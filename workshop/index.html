@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magnet Tibeb Workshop</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0..1&display=swap">
+  <link rel="stylesheet" href="css/workshop.css">
+</head>
+<body class="accent-amber">
+  <header class="ws-header">
+    <div class="ws-header-inner">
+      <div>
+        <a href="../index.html" id="wsBrandLink" class="ws-brand">Magnet Tibeb</a>
+        <div class="ws-brand-sub" id="wsBrandSub">Workshop Portal</div>
+      </div>
+      <div class="ws-header-actions">
+        <button type="button" class="ws-pill-btn amber" data-nav="distributions">Received Items</button>
+        <button type="button" class="ws-pill-btn emerald" data-nav="payments">Payments</button>
+        <button type="button" class="ws-pill-btn" data-nav="queue">My Queue</button>
+        <div class="ws-user-badge">
+          <span id="wsUserName">Staff</span>
+          <span class="ws-user-role" id="wsUserRole">tailor</span>
+        </div>
+        <button type="button" class="ws-pill-btn danger" id="wsSignOut">Sign out</button>
+      </div>
+      <button type="button" class="ws-menu-btn" id="wsMenuBtn" aria-label="Menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="ws-drawer-overlay" id="wsDrawerOverlay"></div>
+  <aside class="ws-drawer" id="wsDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <strong id="wsDrawerTitle">Menu</strong>
+      <button type="button" id="wsDrawerClose" style="background:none;border:none;cursor:pointer">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="ws-drawer-nav">
+      <button type="button" class="ws-drawer-link" data-nav="queue">My Queue</button>
+      <button type="button" class="ws-drawer-link" data-nav="distributions">Received Items</button>
+      <button type="button" class="ws-drawer-link" data-nav="payments">Payments Received</button>
+      <button type="button" class="ws-drawer-link danger" data-nav="signout">Sign out</button>
+    </nav>
+  </aside>
+
+  <main class="ws-main" id="wsRoot"></main>
+  <div class="ws-toast" id="wsToast" role="status"></div>
+
+  <script src="../js/locations.js"></script>
+  <script src="js/mock-data.js"></script>
+  <script src="js/workshop.js"></script>
+</body>
+</html>

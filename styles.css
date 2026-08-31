@@ -1,0 +1,88 @@
+/* ==========================================================================
+   MAGNET TIBEB SHOP — Mint Sage & Light Ochre Master Stylesheet
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;600;700&display=swap');
+
+:root {
+  /* Core Color Palette — Mint Sage & Light Ochre Theme */
+  --bg-dark: #EAEFE9 !important;
+  --bg-surface: #F3F7F2 !important;
+  --bg-surface-elevated: #FFFFFF !important;
+  --bg-glass: rgba(234, 239, 233, 0.94) !important;
+  --bg-glass-card: rgba(243, 247, 242, 0.94) !important;
+  
+  --mint-primary: #3B6B56 !important;
+  --mint-bright: #5F9B81 !important;
+  --mint-dark: #264738 !important;
+  --mint-light: #E2EBE4 !important;
+  --ochre-accent: #D9A045 !important;
+  --ochre-bright: #E5B25D !important;
+  
+  --mint-gradient: linear-gradient(135deg, #5F9B81 0%, #3B6B56 60%, #264738 100%) !important;
+  --mint-btn-gradient: linear-gradient(135deg, #3B6B56 0%, #264738 100%) !important;
+
+  --obsidian-border: rgba(59, 107, 86, 0.35) !important;
+  --obsidian-border-subtle: rgba(59, 107, 86, 0.18) !important;
+
+  --text-main: #1F2D26 !important;
+  --text-muted: #55685F !important;
+  --text-gold: #D9A045 !important;
+
+  --font-display: 'Cinzel', serif;
+  --font-editorial: 'Cormorant Garamond', serif;
+  --font-sans: 'Outfit', 'Noto Sans Ethiopic', sans-serif;
+
+  --header-height: 84px;
+  --max-width: 1440px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-gold: 0 12px 35px -6px rgba(59, 107, 86, 0.35) !important;
+  --shadow-card: 0 12px 30px rgba(31, 45, 38, 0.08) !important;
+  --shadow-heavy: 0 20px 45px rgba(31, 45, 38, 0.14) !important;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  color-scheme: light;
+}
+
+body {
+  background-color: #EAEFE9 !important;
+  color: #1F2D26 !important;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+  background-image: 
+    radial-gradient(circle at 80% 10%, rgba(95, 155, 129, 0.18) 0%, transparent 50%),
+    radial-gradient(circle at 20% 60%, rgba(217, 160, 69, 0.14) 0%, transparent 60%),
+    radial-gradient(circle at 50% 90%, rgba(59, 107, 86, 0.08) 0%, transparent 40%) !important;
+}
+
+.custom-modal-overlay {
+  position: fixed; inset: 0; z-index: 2000;
+  background: rgba(31, 45, 38, 0.82); backdrop-filter: blur(12px);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
+  padding: 1.5rem;
+}
+.custom-modal-overlay.active {
+  opacity: 1; pointer-events: auto;
+}

@@ -1,0 +1,3147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAGNET Design | Artisanal Ethiopian Haute Couture & Bespoke Fashion</title>
+  <meta name="description" content="Welcome to Magnet Tibeb Shop — luxury Ethiopian haute couture with boutiques in Addis Ababa and Mekelle. Hand-crafted Habesha Kemis, Netela, and Gabi.">
+  
+  <!-- Material Symbols Outlined -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0..1&display=swap">
+
+  <!-- Embedded Direct Styles for Mint Sage & Light Ochre Theme -->
+  <style>
+    /* Google Fonts Import */
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;600;700&display=swap');
+
+    :root {
+      /* Charcoal wall palette — matches Magnet Design signage */
+      --wall-charcoal: #2B2B2B;
+      --wall-charcoal-deep: #242424;
+      --wall-charcoal-light: #383838;
+      --bg-dark: #2B2B2B !important;
+      --bg-surface: #323232 !important;
+      --bg-surface-elevated: #3C3C3C !important;
+      --bg-glass: rgba(43, 43, 43, 0.94) !important;
+      --bg-glass-card: rgba(50, 50, 50, 0.94) !important;
+      
+      /* Mint Sage & Light Ochre Highlights */
+      --mint-primary: #3B6B56 !important;         /* Deep Rich Mint Sage */
+      --mint-bright: #5F9B81 !important;          /* Luminous Mint Sage Glow */
+      --mint-dark: #264738 !important;            /* Deep Forest Sage */
+      --mint-light: #E2EBE4 !important;           /* Soft Mint Tint */
+      --ochre-accent: #D9A045 !important;         /* Warm Luminous Light Ochre */
+      --ochre-bright: #E5B25D !important;         /* Golden Light Ochre Glow */
+      
+      --mint-gradient: linear-gradient(135deg, #5F9B81 0%, #3B6B56 60%, #264738 100%) !important;
+      --mint-btn-gradient: linear-gradient(135deg, #3B6B56 0%, #264738 100%) !important;
+
+      --obsidian-border: rgba(217, 160, 69, 0.22) !important;
+      --obsidian-border-subtle: rgba(255, 255, 255, 0.1) !important;
+
+      /* Typography Colors — light on charcoal */
+      --text-main: #EDE8E2 !important;
+      --text-muted: #B8B0A6 !important;
+      --text-gold: #D9A045 !important;
+
+      /* Fonts — bold display matching MAGNET Design logo */
+      --font-display: 'Syne', 'Outfit', sans-serif;
+      --font-brand: 'Bebas Neue', 'Syne', sans-serif;
+      --font-editorial: 'Cormorant Garamond', serif;
+      --font-sans: 'Outfit', 'Noto Sans Ethiopic', sans-serif;
+
+      /* Structural Variables */
+      --header-height: 84px;
+      --max-width: 1440px;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 9999px;
+
+      /* Timing */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-slow: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+
+      /* Shadows & Mint Glows */
+      --shadow-gold: 0 12px 35px -6px rgba(59, 107, 86, 0.35) !important;
+      --shadow-card: 0 12px 30px rgba(31, 45, 38, 0.08) !important;
+      --shadow-heavy: 0 20px 45px rgba(31, 45, 38, 0.14) !important;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: var(--wall-charcoal) !important;
+      color: var(--text-main) !important;
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(255,255,255,0.05) 0%, transparent 55%),
+        radial-gradient(ellipse at 20% 80%, rgba(0,0,0,0.25) 0%, transparent 50%),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E") !important;
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--wall-charcoal-deep); }
+    ::-webkit-scrollbar-thumb { background: rgba(217, 160, 69, 0.45); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #D9A045; }
+
+    .ethiopian-pattern-overlay {
+      position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: 0.02;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 0l10 10h-20l10-10zM0 40l10-10v20l-10-10zM80 40l-10 10v-20l10 10zM40 80l-10-10h20l-10 10z' fill='%23D9A045' fill-rule='evenodd'/%3E%3C/svg%3E");
+    }
+
+    .section-header { text-align: center; margin-bottom: 3.5rem; }
+
+    .container {
+      width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 2rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed; top: 0; left: 0; width: 100%; height: var(--header-height);
+      z-index: 100; background: rgba(43, 43, 43, 0.92) !important;
+      backdrop-filter: blur(16px); border-bottom: 1px solid var(--obsidian-border-subtle);
+    }
+
+    .site-header.scrolled {
+      background: rgba(36, 36, 36, 0.98) !important;
+      border-bottom: 1px solid var(--obsidian-border);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .header-container {
+      display: flex; align-items: center; justify-content: space-between; height: 100%;
+    }
+
+    .brand-logo-left { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; cursor: pointer; }
+
+    .brand-logo-img {
+      height: 58px; width: auto; max-width: min(280px, 42vw); display: block; object-fit: contain;
+      filter: brightness(1.08) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+      transition: transform var(--transition-fast), filter var(--transition-fast);
+    }
+    .brand-logo-left:hover .brand-logo-img {
+      transform: scale(1.03);
+      filter: drop-shadow(0 4px 14px rgba(217, 160, 69, 0.25));
+    }
+    @media (max-width: 640px) { .brand-logo-img { height: 42px; } }
+
+    .brand-symbol {
+      width: 38px; height: 38px; background: var(--mint-gradient);
+      clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: var(--shadow-gold); flex-shrink: 0;
+    }
+
+    .brand-symbol span { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; color: #FFFFFF; }
+
+    .brand-name {
+      font-family: var(--font-brand); font-size: 1.5rem; font-weight: 400; letter-spacing: 0.12em;
+      color: #EDE8E2 !important; line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 0.62rem; letter-spacing: 0.28em; color: #D9A045 !important;
+      display: block; font-family: var(--font-sans); font-weight: 700; text-transform: uppercase; margin-top: 2px;
+    }
+
+    .nav-links-center { display: flex; align-items: center; gap: 2rem; list-style: none; }
+
+    .nav-link-item {
+      font-family: var(--font-brand);
+      color: var(--text-muted) !important; text-decoration: none; font-size: 0.9rem; font-weight: 400;
+      letter-spacing: 0.14em; text-transform: uppercase; transition: color var(--transition-fast);
+    }
+
+    .nav-link-item:hover, .nav-link-item.active { color: #D9A045 !important; }
+
+    .header-actions-right { display: flex; align-items: center; gap: 1.2rem; }
+
+    .pill-btn-outline {
+      background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.18) !important;
+      color: var(--text-muted) !important; padding: 0.45rem 1.1rem; border-radius: var(--radius-pill);
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 0.5rem; transition: all var(--transition-fast); text-decoration: none;
+    }
+
+    .pill-btn-outline:hover {
+      border-color: #D9A045 !important; color: #D9A045 !important;
+      background: rgba(217, 160, 69, 0.08) !important; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    }
+
+    .sign-in-btn-nav {
+      background: var(--mint-btn-gradient) !important;
+      border: 1px solid #3B6B56 !important;
+      color: #FFFFFF !important;
+      font-family: var(--font-sans);
+      font-size: 0.75rem; font-weight: 800; letter-spacing: 0.15em;
+      text-transform: uppercase; padding: 0.5rem 1.2rem;
+      border-radius: var(--radius-pill); cursor: pointer;
+      box-shadow: 0 4px 15px rgba(59, 107, 86, 0.25);
+      transition: all var(--transition-fast); outline: none;
+      display: inline-flex; align-items: center; gap: 0.4rem;
+    }
+
+    .sign-in-btn-nav:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(59, 107, 86, 0.4);
+    }
+
+    /* Hero Section — image-only split */
+    .hero-section {
+      padding-top: var(--header-height);
+      background: var(--wall-charcoal) !important;
+      overflow: hidden;
+    }
+
+    .hero-split-visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      height: calc(100vh - var(--header-height));
+      min-height: 520px;
+    }
+
+    .hero-split-pane { position: relative; overflow: hidden; min-height: 0; background: var(--wall-charcoal); }
+    .hero-split-pane img {
+      width: 100%; height: 100%; display: block;
+    }
+    .hero-split-pane--heritage img { object-fit: cover; object-position: center top; }
+    .hero-split-pane--sign {
+      display: flex; align-items: center; justify-content: center;
+      background: var(--wall-charcoal);
+    }
+    .hero-split-pane--sign .hero-sign-bg {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: center center;
+      opacity: 0.45;
+    }
+    .hero-sign-copy {
+      position: relative; z-index: 2; pointer-events: none;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 2rem 1.5rem;
+    }
+    .hero-sign-title {
+      font-family: var(--font-brand);
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      font-weight: 400; letter-spacing: 0.16em; line-height: 1.05;
+      background: linear-gradient(180deg, #F8F2EA 0%, #D9A045 45%, #B8862E 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 3px 6px rgba(0,0,0,0.8)) drop-shadow(0 0 28px rgba(217,160,69,0.35));
+    }
+    .hero-sign-subtitle {
+      font-family: var(--font-display);
+      font-size: clamp(0.7rem, 1.4vw, 1rem);
+      font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase;
+      margin-top: 0.85rem;
+      color: #EDE8E2;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.85), 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    @media (max-width: 768px) {
+      .hero-split-visual {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+        min-height: calc(100vh - var(--header-height));
+      }
+    }
+
+    .hero-glow-bg { display: none; }
+
+    .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+
+    .hero-content-badge {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      background: rgba(59, 107, 86, 0.12) !important; border: 1px solid var(--obsidian-border) !important;
+      padding: 0.4rem 1rem; border-radius: var(--radius-pill);
+      font-size: 0.75rem; font-weight: 800; letter-spacing: 0.2em; color: #3B6B56 !important;
+      text-transform: uppercase; margin-bottom: 1.5rem;
+    }
+
+    .hero-content-badge span.pulse-dot {
+      width: 7px; height: 7px; background: #3B6B56; border-radius: 50%;
+      box-shadow: 0 0 10px #3B6B56; animation: pulseGlow 2s infinite;
+    }
+
+    @keyframes pulseGlow { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.5); opacity: 0.5; } }
+
+    .hero-title {
+      font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4.2rem);
+      font-weight: 800; line-height: 1.12; letter-spacing: -0.01em; color: #1F2D26 !important; margin-bottom: 1.5rem;
+    }
+
+    .hero-description {
+      font-family: var(--font-editorial); font-size: clamp(1.2rem, 2vw, 1.45rem);
+      color: #55685F !important; line-height: 1.6; margin-bottom: 2.5rem; max-width: 520px;
+    }
+
+    .hero-btn-group { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+
+    .cta-btn-gold {
+      background: var(--mint-btn-gradient) !important; color: #FFFFFF !important; border: none;
+      padding: 0.75rem 1.6rem; border-radius: var(--radius-pill);
+      font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+      cursor: pointer; box-shadow: var(--shadow-gold); transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+      text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+
+    .cta-btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 40px -6px rgba(59, 107, 86, 0.5); }
+
+    .btn-secondary-outline {
+      background: transparent !important; color: #EDE8E2 !important; border: 1px solid rgba(255,255,255,0.18) !important;
+      padding: 0.75rem 1.6rem; border-radius: var(--radius-pill); font-size: 0.8rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase; cursor: pointer; transition: all var(--transition-fast);
+      text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+
+    .btn-secondary-outline:hover { border-color: #D9A045 !important; color: #D9A045 !important; background: rgba(217, 160, 69, 0.08) !important; }
+
+    /* Carousel Cards */
+    .hero-spotlight-stage { position: relative; height: 540px; width: 100%; display: flex; align-items: center; justify-content: center; }
+
+    .spotlight-card {
+      position: absolute; width: 320px; height: 480px; border-radius: var(--radius-lg); overflow: hidden;
+      background: #FFFFFF !important; border: 1px solid var(--obsidian-border) !important;
+      box-shadow: var(--shadow-heavy); transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1); cursor: pointer;
+    }
+
+    .spotlight-card.active { z-index: 10; transform: translateX(0) scale(1) rotate(0deg); opacity: 1; box-shadow: var(--shadow-gold), var(--shadow-heavy); }
+    .spotlight-card.next { z-index: 5; transform: translateX(110px) scale(0.88) rotate(4deg); opacity: 0.8; }
+    .spotlight-card.prev { z-index: 5; transform: translateX(-110px) scale(0.88) rotate(-4deg); opacity: 0.8; }
+
+    .spotlight-img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--transition-slow); }
+    .spotlight-card:hover .spotlight-img { transform: scale(1.08); }
+
+    .spotlight-gradient-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(31, 45, 38, 0.9) 100%); }
+    .spotlight-info { position: absolute; bottom: 0; left: 0; width: 100%; padding: 1.5rem; z-index: 2; color: #FFFFFF !important; }
+    .spotlight-tag { font-size: 0.65rem; font-weight: 800; letter-spacing: 0.25em; color: #D9A045 !important; text-transform: uppercase; margin-bottom: 0.25rem; }
+    .spotlight-title { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; color: #FFFFFF !important; }
+    .spotlight-price-row { display: flex; align-items: center; justify-content: space-between; }
+    .spotlight-price { font-weight: 800; font-size: 1.1rem; color: #FFFFFF !important; }
+
+    .carousel-nav-btn {
+      position: absolute; bottom: -20px; width: 44px; height: 44px; border-radius: 50%;
+      background: #FFFFFF !important; border: 1px solid var(--obsidian-border) !important;
+      color: #3B6B56 !important; cursor: pointer; z-index: 20; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 15px rgba(31, 45, 38, 0.12);
+    }
+    .carousel-nav-btn:hover { background: var(--mint-btn-gradient) !important; color: #FFFFFF !important; }
+    .carousel-prev-btn { left: 20%; } .carousel-next-btn { right: 20%; }
+
+    /* Collection Section */
+    .collection-section { padding: 6rem 0; background: transparent !important; }
+    .section-tag {
+      font-family: var(--font-brand);
+      font-size: 0.85rem; font-weight: 400; letter-spacing: 0.35em; color: #D9A045 !important;
+      text-transform: uppercase; margin-bottom: 0.75rem; display: block;
+    }
+    .section-title {
+      font-family: var(--font-display); font-size: clamp(2.4rem, 4vw, 3.6rem); font-weight: 800;
+      letter-spacing: -0.02em; line-height: 1.05;
+      background: linear-gradient(135deg, #F5EFE8 0%, #D9A045 55%, #E5B25D 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent !important;
+      margin-bottom: 1rem;
+    }
+    .section-subtitle { font-family: var(--font-editorial); font-size: 1.25rem; color: var(--text-muted) !important; max-width: 580px; margin: 0 auto; }
+
+    .filter-pills { display: flex; align-items: center; justify-content: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 3rem; }
+    .filter-btn {
+      font-family: var(--font-brand);
+      background: var(--bg-surface) !important; border: 1px solid var(--obsidian-border-subtle) !important;
+      color: var(--text-muted) !important; padding: 0.65rem 1.4rem; border-radius: var(--radius-pill);
+      font-size: 0.95rem; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--mint-btn-gradient) !important; color: #FFFFFF !important; border-color: #3B6B56 !important; box-shadow: var(--shadow-gold);
+    }
+
+    .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+    .product-card {
+      background: var(--bg-surface-elevated) !important; border-radius: var(--radius-md); overflow: hidden;
+      border: 1px solid var(--obsidian-border-subtle) !important; box-shadow: var(--shadow-card);
+      transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
+      position: relative; display: flex; flex-direction: column;
+    }
+    .product-card:hover { transform: translateY(-8px); border-color: #3B6B56 !important; box-shadow: var(--shadow-gold), var(--shadow-heavy); }
+
+    .product-image-wrap { position: relative; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; }
+    .product-img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--transition-slow); }
+    .product-card:hover .product-img { transform: scale(1.08); }
+
+    .wishlist-btn {
+      position: absolute; top: 1rem; right: 1rem; width: 36px; height: 36px; border-radius: 50%;
+      background: rgba(43, 43, 43, 0.85); backdrop-filter: blur(8px); border: 1px solid rgba(217, 160, 69, 0.35);
+      color: #D9A045; cursor: pointer; display: flex; align-items: center; justify-content: center;
+    }
+
+    .product-body { padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
+    .product-category { font-family: var(--font-brand); font-size: 0.75rem; font-weight: 400; letter-spacing: 0.22em; color: #D9A045 !important; text-transform: uppercase; margin-bottom: 0.4rem; }
+    .product-name { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: #EDE8E2 !important; margin-bottom: 0.5rem; line-height: 1.3; }
+    .product-rating { display: flex; align-items: center; gap: 0.3rem; font-size: 0.75rem; font-weight: 700; color: #D9A045 !important; margin-bottom: 0.75rem; }
+    .product-price { font-size: 1.25rem; font-weight: 800; color: #EDE8E2 !important; margin-top: auto; margin-bottom: 1.2rem; }
+    
+    .product-order-btn {
+      width: 100%; background: rgba(217, 160, 69, 0.1) !important; border: 1px solid rgba(217, 160, 69, 0.35) !important;
+      color: #D9A045 !important; padding: 0.75rem; border-radius: var(--radius-sm);
+      font-size: 0.75rem; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; cursor: pointer;
+    }
+    .product-order-btn:hover { background: var(--mint-btn-gradient) !important; color: #FFFFFF !important; border-color: #3B6B56 !important; box-shadow: var(--shadow-gold); }
+
+    /* Craft Section */
+    .craft-section { padding: 6rem 0; background: transparent !important; position: relative; }
+
+    .locations-section { padding: 5rem 0; background: transparent !important; }
+    .locations-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-top: 2rem; }
+    @media (min-width: 768px) { .locations-grid { grid-template-columns: 1fr 1fr; } }
+    .location-card {
+      background: var(--bg-surface-elevated); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;
+      overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    }
+    .location-card img { width: 100%; height: 180px; object-fit: cover; }
+    .location-card-body { padding: 1.25rem; }
+    .location-card h3 { font-family: var(--font-display); font-size: 1.15rem; color: #EDE8E2; margin: 0 0 0.35rem; }
+    .location-card .loc-city { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #D9A045; }
+    .location-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; margin: 0.5rem 0 0; }
+    .location-card .loc-meta { margin-top: 0.75rem; font-size: 0.8rem; color: #D9A045; font-weight: 600; }
+
+    main { position: relative; z-index: 2; }
+
+    .co-dialog { max-width: 960px; max-height: 94vh; overflow-y: auto; padding: 2rem; }
+    .co-section {
+      background: var(--bg-surface); border: 1px solid var(--obsidian-border-subtle);
+      border-radius: 12px; padding: 1.2rem; margin-bottom: 1rem;
+    }
+    .co-section-title {
+      font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;
+      color: #EDE8E2; margin: 0 0 0.75rem;
+    }
+    .co-section-hint { font-size: 0.85rem; color: var(--text-muted); margin: -0.35rem 0 0.75rem; line-height: 1.5; }
+    .co-measure-grid { display: flex; flex-direction: column; gap: 1rem; }
+    .co-measure-group-label {
+      font-size: 0.65rem; font-weight: 800; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.35rem;
+    }
+    .co-measure-fields {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.65rem 0.75rem;
+    }
+    @media (min-width: 640px) { .co-measure-fields { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 900px) { .co-measure-fields { grid-template-columns: repeat(4, 1fr); } }
+    .co-measure-field label { display: block; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.2rem; }
+    .co-measure-field input { width: 100%; max-width: 5.5rem; font-family: monospace; font-size: 0.75rem; }
+    .co-measure-unit { font-size: 0.58rem; color: var(--text-muted); font-weight: 700; margin-left: 0.2rem; }
+    .co-measure-guide { overflow: hidden; border: 1px solid var(--obsidian-border-subtle); border-radius: 8px; background: var(--bg-surface-elevated); margin-bottom: 0.75rem; }
+    .co-measure-guide img { display: block; width: 100%; max-height: 320px; object-fit: contain; margin: 0 auto; }
+    .co-piece-banner {
+      background: rgba(217, 160, 69, 0.08); border: 1px solid rgba(217, 160, 69, 0.25);
+      border-radius: 8px; padding: 0.65rem 0.85rem; margin-bottom: 0.75rem; font-size: 0.82rem; color: #EDE8E2;
+    }
+    .co-piece-banner strong { color: #D9A045; }
+
+    .rm-dialog { max-width: 560px; max-height: 94vh; overflow-y: auto; padding: 2rem; }
+    .rm-qty-row { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .rm-qty-label { font-size: 0.65rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); }
+    .rm-qty-control { display: flex; align-items: center; border: 1px solid var(--obsidian-border-subtle); border-radius: 4px; overflow: hidden; }
+    .rm-qty-btn {
+      width: 40px; height: 40px; border: none; background: var(--bg-surface-elevated); color: #D9A045; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .rm-qty-btn:hover { background: var(--bg-surface); }
+    .rm-qty-value {
+      width: 48px; height: 40px; display: flex; align-items: center; justify-content: center;
+      border-left: 1px solid var(--obsidian-border-subtle); border-right: 1px solid var(--obsidian-border-subtle);
+      font-family: var(--font-display); font-weight: 700; color: #EDE8E2;
+    }
+    .rm-total { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #D9A045; }
+    .rm-secure-box {
+      border-left: 4px solid #D9A045; background: rgba(217, 160, 69, 0.08); padding: 0.85rem 1rem;
+      font-size: 0.85rem; line-height: 1.6; color: #EDE8E2; margin-bottom: 1rem;
+    }
+    .rm-bank-card {
+      border: 1px solid var(--obsidian-border-subtle); background: var(--bg-surface-elevated); padding: 0.85rem 1rem;
+      font-size: 0.82rem; margin-bottom: 0.5rem;
+    }
+    .rm-bank-row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.25rem 0; }
+    .rm-bank-row span:first-child { color: var(--text-muted); }
+    .rm-bank-row span:last-child { font-weight: 700; text-align: right; color: #EDE8E2; }
+    .rm-upload-zone {
+      border: 2px dashed rgba(217, 160, 69, 0.35); border-radius: 8px; padding: 1.5rem;
+      text-align: center; cursor: pointer; background: var(--bg-surface); transition: background 0.15s;
+    }
+    .rm-upload-zone:hover { background: var(--bg-surface-elevated); }
+    .rm-product-header { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+    .rm-product-thumb { width: 72px; height: 96px; object-fit: cover; border-radius: 8px; border: 1px solid var(--obsidian-border-subtle); }
+    .co-upload-zone {
+      border: 2px dashed rgba(217, 160, 69, 0.35); border-radius: 10px; padding: 1.5rem;
+      text-align: center; cursor: pointer; background: var(--bg-surface); transition: background 0.15s;
+    }
+    .co-upload-zone:hover { background: var(--bg-surface-elevated); }
+    .co-design-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin-top: 0.75rem; }
+    .co-design-thumb { position: relative; aspect-ratio: 1; border-radius: 8px; overflow: hidden; border: 1px solid var(--obsidian-border-subtle); }
+    .co-design-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .craft-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    
+    .craft-image-container {
+      position: relative; border-radius: 28px; overflow: hidden;
+      border: 2px solid var(--mint-primary) !important;
+      box-shadow: 0 20px 40px -10px rgba(59, 107, 86, 0.25); transform: rotate(-1deg); transition: transform 0.5s ease;
+    }
+
+    .craft-image-container:hover { transform: rotate(0deg) scale(1.02); }
+    .craft-image { width: 100%; height: 520px; object-fit: cover; display: block; }
+
+    .atelier-badge-overlay {
+      position: absolute; bottom: 20px; left: 20px; right: 20px;
+      background: rgba(43, 43, 43, 0.92) !important; backdrop-filter: blur(12px); border: 1px solid rgba(217, 160, 69, 0.25);
+      border-radius: 16px; padding: 1.2rem;
+    }
+
+    /* Footer */
+    .site-footer { background: var(--wall-charcoal-deep) !important; border-top: 1px solid var(--obsidian-border-subtle) !important; padding: 5rem 0 2rem 0; margin-top: 6rem; color: #EDE8E2 !important; position: relative; z-index: 2; }
+    .footer-grid { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 3rem; margin-bottom: 4rem; }
+    .footer-brand-desc { color: #D6C5BC !important; font-size: 0.9rem; margin-top: 1rem; max-width: 320px; line-height: 1.6; }
+    .footer-title { font-family: var(--font-display); font-size: 0.9rem; font-weight: 800; letter-spacing: 0.15em; color: #D9A045 !important; text-transform: uppercase; margin-bottom: 1.5rem; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+    .footer-link { color: #D6C5BC !important; text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    .footer-link:hover { color: #F3F7F2 !important; }
+    .footer-bottom { border-top: 1px solid rgba(59, 107, 86, 0.2); padding-top: 2rem; display: flex; align-items: center; justify-content: space-between; color: #D6C5BC !important; font-size: 0.85rem; font-weight: 600; }
+
+    /* HIGH Z-INDEX MODAL OVERLAY FIX (>3000 TO SURPASS DASHBOARD) */
+    .custom-modal-overlay {
+      position: fixed; inset: 0; z-index: 4000 !important;
+      background: rgba(0, 0, 0, 0.75); backdrop-filter: blur(12px);
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; pointer-events: none; transition: opacity 0.3s ease;
+      padding: 1.5rem;
+    }
+    .custom-modal-overlay.active {
+      opacity: 1 !important; pointer-events: auto !important;
+    }
+    .dialog-content {
+      background: var(--bg-surface-elevated) !important; border: 1px solid var(--obsidian-border-subtle) !important;
+      border-radius: var(--radius-lg); padding: 2.5rem; color: #EDE8E2 !important;
+      position: relative; max-width: 440px; width: 100%; box-shadow: var(--shadow-heavy);
+      transform: scale(0.95); transition: transform 0.3s ease;
+    }
+    .custom-modal-overlay.active .dialog-content {
+      transform: scale(1);
+    }
+    .dialog-close-btn {
+      position: absolute; top: 1.25rem; right: 1.25rem; background: none; border: none;
+      color: var(--text-muted); font-size: 1.5rem; cursor: pointer; width: 36px; height: 36px;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    }
+    .dialog-close-btn:hover { color: #FFFFFF; background: #3B6B56; }
+    .dialog-title { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: #EDE8E2 !important; margin-bottom: 0.4rem; }
+    .form-label { display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; color: #D9A045 !important; text-transform: uppercase; margin-bottom: 0.3rem; }
+    .form-input, .form-select, .form-textarea { width: 100%; background: var(--bg-surface) !important; border: 1px solid var(--obsidian-border-subtle) !important; color: #EDE8E2 !important; padding: 0.55rem 0.75rem; border-radius: var(--radius-sm); font-size: 0.8rem; outline: none; margin-bottom: 0.6rem; }
+    .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: #D9A045 !important; box-shadow: 0 0 0 2px rgba(217, 160, 69, 0.2); }
+
+    /* Measurement Grid Layout Style */
+    .meas-input-box { display: flex; align-items: center; gap: 0.3rem; }
+    .meas-unit-tag { font-size: 0.65rem; color: var(--text-muted); font-weight: 700; }
+
+    /* DASHBOARD OVERLAY LAYOUT */
+    .dashboard-overlay {
+      position: fixed; inset: 0; z-index: 3000; background: #EAEFE9 !important; color: #1F2D26 !important;
+      display: none; flex-direction: column; overflow: hidden;
+    }
+    .dashboard-overlay.active { display: flex; }
+
+    .dash-layout-container {
+      display: flex; height: 100vh; width: 100vw; overflow: hidden; background: #EAEFE9 !important; color: #1F2D26 !important;
+    }
+    .dash-layout-container.sidebar-right {
+      flex-direction: row-reverse;
+    }
+
+    .dash-sidebar-reference {
+      width: 260px; background: #F3F7F2 !important; border-right: 1px solid var(--obsidian-border-subtle) !important;
+      display: flex; flex-direction: column; justify-content: space-between; padding: 2rem 1.2rem; flex-shrink: 0;
+      transition: all 0.3s ease;
+    }
+    .dash-layout-container.sidebar-right .dash-sidebar-reference {
+      border-right: none; border-left: 1px solid var(--obsidian-border-subtle) !important;
+    }
+
+    .dash-sidebar-brand { margin-bottom: 2.2rem; padding: 0 0.5rem; }
+    .dash-sidebar-brand .brand-name { font-family: var(--font-display); font-size: 1.45rem; font-weight: 800; color: #3B6B56 !important; letter-spacing: -0.01em; }
+    .dash-sidebar-brand .brand-sub { font-size: 0.65rem; font-weight: 700; color: #55685F !important; letter-spacing: 0.22em; text-transform: uppercase; margin-top: 2px; }
+
+    .dash-sidebar-nav { display: flex; flex-direction: column; gap: 0.35rem; list-style: none; }
+    .dash-sidebar-link {
+      display: flex; align-items: center; gap: 0.85rem; padding: 0.75rem 1rem; border-radius: 8px;
+      font-size: 0.75rem; font-weight: 800; letter-spacing: 0.15em; color: #55685F !important; text-decoration: none; cursor: pointer; transition: all 0.2s;
+    }
+    .dash-sidebar-link:hover { background: rgba(59, 107, 86, 0.1) !important; color: #3B6B56 !important; }
+    .dash-sidebar-link.active { background: var(--mint-btn-gradient) !important; color: #FFFFFF !important; box-shadow: var(--shadow-gold) !important; }
+
+    .dash-main-area { flex: 1; display: flex; flex-direction: column; overflow: hidden; background: #EAEFE9 !important; }
+    
+    .dash-top-header {
+      height: 64px; border-bottom: 1px solid var(--obsidian-border-subtle) !important; padding: 0 2.5rem;
+      display: flex; align-items: center; justify-content: space-between; background: #F3F7F2 !important; flex-shrink: 0;
+    }
+
+    /* DABRE REPLICATED ORDER STAT CARDS & TABLE STYLES */
+    .dabre-stat-card {
+      background: #FFFFFF; border: 1px solid var(--obsidian-border); border-radius: 12px;
+      padding: 1rem 1.25rem; display: flex; align-items: center; justify-content: space-between;
+      cursor: pointer; transition: all 0.2s; position: relative; overflow: hidden;
+    }
+    .dabre-stat-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(31,45,38,0.06); }
+    .dabre-stat-card.active { border-color: #3B6B56; background: rgba(59,107,86,0.06); box-shadow: 0 0 0 2px #3B6B56; }
+    .dabre-stat-label { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.12em; color: #55685F; text-transform: uppercase; }
+    .dabre-stat-value { font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: #1F2D26; margin-top: 4px; }
+    .dabre-stat-icon { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(59,107,86,0.1); color: #3B6B56; }
+
+    .dabre-order-row {
+      display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.25rem;
+      background: #FFFFFF; border-bottom: 1px solid var(--obsidian-border-subtle);
+      transition: background 0.2s; cursor: pointer;
+    }
+    .dabre-order-row:hover { background: rgba(59,107,86,0.04); }
+
+    .step-pill {
+      display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.6rem; border-radius: 6px;
+      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .step-pill.production { background: rgba(59,107,86,0.12); color: #3B6B56; border: 1px solid rgba(59,107,86,0.3); }
+    .step-pill.payment { background: rgba(217,160,69,0.15); color: #B37D28; border: 1px solid rgba(217,160,69,0.4); }
+    .step-pill.completed { background: rgba(46,125,50,0.12); color: #2E7D32; border: 1px solid rgba(46,125,50,0.3); }
+    .step-pill.pending { background: rgba(217,160,69,0.15); color: #B37D28; border: 1px solid rgba(217,160,69,0.4); }
+
+    /* Collection Selector Card Grid in Walk-in Modal */
+    .dabre-collection-grid-item {
+      border: 1px solid var(--obsidian-border-subtle); border-radius: 8px; overflow: hidden;
+      cursor: pointer; transition: all 0.2s; background: #FFFFFF; text-align: left;
+    }
+    .dabre-collection-grid-item:hover { border-color: #3B6B56; }
+    .dabre-collection-grid-item.selected { border-color: #3B6B56; box-shadow: 0 0 0 2px #3B6B56; background: rgba(59,107,86,0.06); }
+
+    @media (max-width: 992px) {
+      .dash-layout-container { flex-direction: column; }
+      .dash-sidebar-reference { width: 100%; height: auto; border-right: none; border-bottom: 1px solid var(--obsidian-border-subtle) !important; }
+    }
+
+    /* Dabre-style staff sign-in screen */
+    .auth-screen {
+      position: fixed; inset: 0; z-index: 5000;
+      display: none; background: #F3F7F2;
+      font-family: var(--font-sans, 'Outfit', system-ui, sans-serif);
+    }
+    .auth-screen.active { display: flex; }
+    .auth-panel-left {
+      position: relative; display: none; width: 48%; overflow: hidden;
+    }
+    @media (min-width: 1024px) { .auth-panel-left { display: block; } }
+    .auth-panel-left img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    }
+    .auth-panel-left::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(38,71,56,0.92), rgba(59,107,86,0.5), rgba(31,45,38,0.28));
+    }
+    .auth-panel-left-inner {
+      position: relative; z-index: 2; display: flex; flex-direction: column;
+      justify-content: space-between; height: 100%; padding: 3rem 3.5rem; color: #fff;
+    }
+    .auth-panel-brand {
+      font-family: var(--font-brand);
+      font-size: 1.75rem; letter-spacing: 0.22em;
+      color: #fff; text-decoration: none;
+    }
+    .auth-panel-eyebrow {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase;
+      color: rgba(255,255,255,0.72);
+    }
+    .auth-panel-title {
+      font-family: var(--font-display); font-size: clamp(2rem, 3.5vw, 3.25rem);
+      line-height: 1.12; font-weight: 700; margin-top: 1rem;
+    }
+    .auth-panel-copy {
+      margin-top: 1.1rem; max-width: 22rem; font-size: 0.88rem; line-height: 1.65;
+      color: rgba(255,255,255,0.82);
+    }
+    .auth-panel-foot {
+      font-size: 0.62rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+    }
+    .auth-panel-right {
+      position: relative; flex: 1; display: flex; flex-direction: column;
+      justify-content: center; padding: 2.5rem 1.5rem;
+      background:
+        radial-gradient(ellipse at 90% 10%, rgba(217,160,69,0.06), transparent 45%),
+        radial-gradient(ellipse at 10% 90%, rgba(0,0,0,0.2), transparent 50%),
+        var(--wall-charcoal);
+    }
+    @media (min-width: 1024px) { .auth-panel-right { padding: 3rem 4rem 3rem 3.5rem; } }
+    .auth-form-wrap { position: relative; width: 100%; max-width: 420px; margin: 0 auto; }
+    .auth-mobile-brand { margin-bottom: 2rem; }
+    @media (min-width: 1024px) { .auth-mobile-brand { display: none; } }
+    .auth-mobile-brand .auth-panel-brand { color: #D9A045; font-size: 1.5rem; }
+    .auth-welcome {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+      color: #D9A045;
+    }
+    .auth-form-title {
+      font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 700; color: #EDE8E2; margin-top: 0.35rem; line-height: 1.1;
+    }
+    .auth-form-sub { margin-top: 0.65rem; font-size: 0.88rem; line-height: 1.6; color: var(--text-muted); }
+    .auth-divider {
+      display: flex; align-items: center; justify-content: center; margin: 1.75rem 0;
+      opacity: 0.5;
+    }
+    .auth-divider::before, .auth-divider::after {
+      content: ''; flex: 1; height: 1px; background: rgba(59,107,86,0.25);
+    }
+    .auth-divider span {
+      width: 8px; height: 8px; margin: 0 0.75rem; transform: rotate(45deg);
+      border: 1px solid rgba(217,160,69,0.45); background: var(--wall-charcoal);
+    }
+    .auth-field-label {
+      display: block; margin-bottom: 0.45rem;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em;
+      text-transform: uppercase; color: #EDE8E2;
+    }
+    .auth-field-input {
+      width: 100%; border: 1px solid rgba(255,255,255,0.15); background: var(--bg-surface);
+      padding: 0.85rem 1rem; font-size: 0.88rem; color: #EDE8E2; outline: none;
+      border-radius: 2px; transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .auth-field-input:focus {
+      border-color: #3B6B56; box-shadow: 0 0 0 1px rgba(59,107,86,0.2);
+    }
+    .auth-field-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; margin-bottom: 0.45rem;
+    }
+    .auth-forgot {
+      font-size: 0.75rem; color: #3B6B56; text-decoration: none;
+    }
+    .auth-forgot:hover { text-decoration: underline; }
+    .auth-remember {
+      display: flex; align-items: center; gap: 0.55rem;
+      font-size: 0.85rem; color: var(--text-muted); margin: 1rem 0 1.25rem; cursor: pointer;
+    }
+    .auth-remember input { width: 1rem; height: 1rem; accent-color: #D9A045; }
+    .auth-submit-btn {
+      width: 100%; border: none; background: #3B6B56; color: #fff;
+      padding: 0.9rem 1rem; font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.22em; text-transform: uppercase; cursor: pointer;
+      transition: background 0.15s, transform 0.1s;
+    }
+    .auth-submit-btn:hover { background: #264738; }
+    .auth-submit-btn:active { transform: scale(0.99); }
+    .auth-back-link {
+      display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 2rem;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--text-muted); text-decoration: none;
+      background: none; border: none; cursor: pointer; padding: 0;
+    }
+    .auth-back-link:hover { color: #D9A045; }
+    .auth-error {
+      display: none; margin-bottom: 1rem; padding: 0.75rem 1rem;
+      border: 1px solid rgba(59,107,86,0.2); background: rgba(59,107,86,0.06);
+      color: #C62828; font-size: 0.82rem; font-weight: 600;
+    }
+    .auth-close-top {
+      position: absolute; top: 1rem; right: 1rem; z-index: 3;
+      width: 2.25rem; height: 2.25rem; border: none; border-radius: 50%;
+      background: rgba(255,255,255,0.08); color: var(--text-muted); cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
+    @media (min-width: 1024px) { .auth-close-top { display: none; } }
+  </style>
+
+  <script src="js/locations.js"></script>
+  <!-- INLINE CRITICAL CORE JS SCRIPT -->
+  <script>
+    window.state = {
+      activeLang: 'EN',
+      activeFilter: 'all',
+      ordersFilter: 'all',
+      ordersSearch: '',
+      currentCardIndex: 0,
+      currentUser: null,
+      currentRole: null,
+      activeTab: 'orders',
+      sidebarPos: 'left',
+      selectedOrder: null,
+      walkInGarmentSource: 'collection',
+      walkInSelectedCollection: '1',
+      walkInGender: 'female',
+      walkInPrice: 18500,
+      walkInDeposit: 9250,
+      customOrderGender: '',
+      customOrderDesignPreviews: [],
+      readyMade: { productId: null, garmentName: '', unitPrice: 0, quantity: 1, receiptUrl: null, receiptFileName: null },
+      orders: [
+        {
+          id: 'MAG-00260', idNum: 260, clientName: 'EMU', phone: '+251 91 102 9384', garment: 'Imperial Menesegene Kemis',
+          type: 'custom', typeLabel: 'CUSTOM ORDER', price: 18500, deposit: 9250, status: 'in_production', statusLabel: 'IN PRODUCTION',
+          measurements: { shoulder_to_bust_tip: '28cm', shoulder_to_under_bust: '35cm', shoulder_to_waist: '42cm', waist_to_feet: '105cm', over_bust: '90cm', full_bust: '94cm', under_bust: '78cm', waist: '76cm', shoulder_width: '40cm', sleeve_length: '60cm', wrist: '16cm', upper_wrist: '28cm', ambar_length: '145cm' },
+          pattern: 'Royal Gold Chevron Leaf', weaver: 'Master Kassahun', designer: 'Elena M.', tailor: 'Tigist B.',
+          embroiderer: 'Solomon T.', inspector: 'Yonas G.', currentStep: 'Embroider Assembling', stepKind: 'production',
+          date: 'Aug 25, 2026 10:51', image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD-PyaAmnOAnH9vtnDmjDWupowURb9496MeyTy6H-IUNJz4ClxWHczuFuEbuBptghgqmuIlg1FtTxK0jpA8HwSBDMfCF5N5gE8OCIMbD2FzxISEX48W341tlnew3o9Q1R2smZKOeQhmc7-HGE4X5tgacUenybeAo9BO69xRbbAUs-YztkN7t5AZsNzTPBgPhesCo9Ppu0zq6pea-Cv-_lRXrXL8kKQC4uWYsaAj-APRlMINd7gH8shAkw'
+        },
+        {
+          id: 'MAG-00272', idNum: 272, clientName: 'ቤተልሔም', phone: '+251 92 445 1109', garment: 'Heavy Traditional Gabi',
+          type: 'custom', typeLabel: 'CUSTOM ORDER', price: 11500, deposit: 5000, status: 'approved', statusLabel: 'APPROVED',
+          measurements: { shirt_length: '78cm', waist: '90cm', chest: '108cm', shoulder_width: '48cm', sleeve_length: '66cm' },
+          pattern: 'Axumite Geometric Border', weaver: 'Master Haile', designer: 'Elena M.', tailor: 'Tigist B.',
+          embroiderer: 'Solomon T.', inspector: 'Yonas G.', currentStep: 'Tailor Prep', stepKind: 'production',
+          date: 'Aug 25, 2026 19:09', image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA9KxJQKC3rVBp4cPNUR-yT0Wd67DKXbecn7SCQbs3Fyecouoa7pROeR38ZaKho1VyXVsaq892_fRmpO3OvEsPN6psdOv-Lbg1SV-TDqX_6ApC99xH5nu1fdFB9_Po5E2AHJxqv_YibcjT29mdtyv_QJ31FtVFiZD8zPxXcRu0qL9K9cW_FD8zj9NXYECK93EUkcw7l3YRgrj4vqffEd1qb80DsONPkucSw-RuB05YNfn1JsoC1E06LoQ'
+        },
+        {
+          id: 'MAG-00285', idNum: 285, clientName: 'ሳይዳ', phone: '+251 94 882 3011', garment: 'Royal Gold Leaf Netela',
+          type: 'custom', typeLabel: 'CUSTOM ORDER', price: 6800, deposit: 3400, status: 'approved', statusLabel: 'APPROVED',
+          measurements: { shoulder_to_waist: '40cm', waist_to_feet: '102cm', full_bust: '92cm', waist: '74cm', shoulder_width: '39cm' },
+          pattern: 'Pure Imperial Gold Weave', weaver: 'Master Solomon', designer: 'Elena M.', tailor: 'Tigist B.',
+          embroiderer: 'Solomon T.', inspector: 'Yonas G.', currentStep: 'Fert Finishing', stepKind: 'production',
+          date: 'Aug 25, 2026 19:15', image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD34UA0XtpoMmaPIUDsApe9Ns2e5m__mw1QvzCHchtvS91542kupYm6sHc8MK0TE1LdL8D9FRp5ZWKJPfwFTZZIIp37QIsNKm_SUCTz3YVnTl4awSnykX9JFhrfQliD1zGvHozXpFwai82By7a3FihW0BvGZJhyxa83Rt6tU2E0Q9KZ1XxNUr0JpvwO9LKZGxZ8Jsbj_iuK73RNJZ5KFt7aeLmkbFoUYNk0zb68LWZYFY2Q4CqrDFmqOQ'
+        },
+        {
+          id: 'MAG-00301', idNum: 301, clientName: 'Dawit Kassa', phone: '+251 91 332 9901', garment: 'Bespoke Men\'s Tibeb Suit',
+          type: 'custom', typeLabel: 'CUSTOM ORDER', price: 24500, deposit: 12000, status: 'in_production', statusLabel: 'IN PRODUCTION',
+          measurements: { shirt_length: '80cm', chest: '104cm', waist: '88cm', shoulder_width: '46cm', sleeve_length: '65cm', trouser_length: '104cm', thigh: '62cm' },
+          pattern: 'Imperial Velvet Edging', weaver: 'Master Kassahun', designer: 'Elena M.', tailor: 'Tigist B.',
+          embroiderer: 'Solomon T.', inspector: 'Yonas G.', currentStep: 'Awaiting Remaining Payment', stepKind: 'payment',
+          date: 'Aug 24, 2026 14:20', image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDhwNLdZFNWORkWKRrIMhvygHTIi4VtcxfBJRcu9rVJ446AKyMGq4tbSxcIK41xfJgqLxorlmYfWurB2TbYMeih4uOKnURy5es9xM-GMi8KGQISix-4ICsNU8avw-Vldc-TQVPcLCBKCca76hoXFEXsnZaVC3yza3BdqIw4Z3ApiaXSxkxxTRH3oIMtxlECDXdGg8M9JOr5ScT_c2w7pHFNVnvW2pf25n2vywfD55cRrxDZPcxCGa44Dg'
+        },
+        {
+          id: 'MAG-00312', idNum: 312, clientName: 'Helina Wolde', phone: '+251 95 667 4321', garment: 'Children\'s Heirloom Set',
+          type: 'ready_made', typeLabel: 'READY MADE', price: 8200, deposit: 8200, status: 'completed', statusLabel: 'COMPLETED',
+          measurements: { standard: 'Age 6-8 Years' },
+          pattern: 'Heirloom Border', weaver: 'Master Haile', designer: 'Elena M.', tailor: 'Tigist B.',
+          embroiderer: 'Solomon T.', inspector: 'Yonas G.', currentStep: 'Completed', stepKind: 'completed',
+          date: 'Aug 23, 2026 11:15', image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDhwNLdZFNWORkWKRrIMhvygHTIi4VtcxfBJRcu9rVJ446AKyMGq4tbSxcIK41xfJgqLxorlmYfWurB2TbYMeih4uOKnURy5es9xM-GMi8KGQISix-4ICsNU8avw-Vldc-TQVPcLCBKCca76hoXFEXsnZaVC3yza3BdqIw4Z3ApiaXSxkxxTRH3oIMtxlECDXdGg8M9JOr5ScT_c2w7pHFNVnvW2pf25n2vywfD55cRrxDZPcxCGa44Dg'
+        }
+      ]
+    };
+
+    window.products = [
+      { id: 1, name: 'Imperial Menesegene Kemis', category: 'women', price: 18500, rating: 5.0, image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD-PyaAmnOAnH9vtnDmjDWupowURb9496MeyTy6H-IUNJz4ClxWHczuFuEbuBptghgqmuIlg1FtTxK0jpA8HwSBDMfCF5N5gE8OCIMbD2FzxISEX48W341tlnew3o9Q1R2smZKOeQhmc7-HGE4X5tgacUenybeAo9BO69xRbbAUs-YztkN7t5AZsNzTPBgPhesCo9Ppu0zq6pea-Cv-_lRXrXL8kKQC4uWYsaAj-APRlMINd7gH8shAkw' },
+      { id: 2, name: 'Heavy Traditional Gabi', category: 'men', price: 11500, rating: 4.9, image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA9KxJQKC3rVBp4cPNUR-yT0Wd67DKXbecn7SCQbs3Fyecouoa7pROeR38ZaKho1VyXVsaq892_fRmpO3OvEsPN6psdOv-Lbg1SV-TDqX_6ApC99xH5nu1fdFB9_Po5E2AHJxqv_YibcjT29mdtyv_QJ31FtVFiZD8zPxXcRu0qL9K9cW_FD8zj9NXYECK93EUkcw7l3YRgrj4vqffEd1qb80DsONPkucSw-RuB05YNfn1JsoC1E06LoQ' },
+      { id: 3, name: 'Royal Gold Leaf Netela', category: 'women', price: 6800, rating: 4.8, image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD34UA0XtpoMmaPIUDsApe9Ns2e5m__mw1QvzCHchtvS91542kupYm6sHc8MK0TE1LdL8D9FRp5ZWKJPfwFTZZIIp37QIsNKm_SUCTz3YVnTl4awSnykX9JFhrfQliD1zGvHozXpFwai82By7a3FihW0BvGZJhyxa83Rt6tU2E0Q9KZ1XxNUr0JpvwO9LKZGxZ8Jsbj_iuK73RNJZ5KFt7aeLmkbFoUYNk0zb68LWZYFY2Q4CqrDFmqOQ' },
+      { id: 4, name: 'Children\'s Heirloom Habesha Set', category: 'kids', price: 8200, rating: 5.0, image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDhwNLdZFNWORkWKRrIMhvygHTIi4VtcxfBJRcu9rVJ446AKyMGq4tbSxcIK41xfJgqLxorlmYfWurB2TbYMeih4uOKnURy5es9xM-GMi8KGQISix-4ICsNU8avw-Vldc-TQVPcLCBKCca76hoXFEXsnZaVC3yza3BdqIw4Z3ApiaXSxkxxTRH3oIMtxlECDXdGg8M9JOr5ScT_c2w7pHFNVnvW2pf25n2vywfD55cRrxDZPcxCGa44Dg' }
+    ];
+
+    window.openAuthModal = function(e) {
+      if (e && typeof e.preventDefault === 'function') {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+      var screen = document.getElementById('authDialog');
+      if (screen) screen.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      var err = document.getElementById('authError');
+      if (err) err.style.display = 'none';
+      return false;
+    };
+
+    window.closeAuthModal = function() {
+      var screen = document.getElementById('authDialog');
+      if (screen) screen.classList.remove('active');
+      document.body.style.overflow = '';
+      var err = document.getElementById('authError');
+      if (err) err.style.display = 'none';
+    };
+
+    /* Mock staff accounts — UI prototype only (no backend) */
+    window.MOCK_USERS = [
+      { username: 'admin',      password: 'Admin@123',      role: 'admin',      displayName: 'Admin User', locationId: 'all' },
+      { username: 'tailor',     password: 'Tailor@123',     role: 'tailor',     displayName: 'Tigist B.', locationId: 'addis' },
+      { username: 'tailor_mk',  password: 'TailorMK@123',   role: 'tailor',     displayName: 'Meron A.', locationId: 'mekelle' },
+      { username: 'embroider',  password: 'Embroider@123',  role: 'embroider',  displayName: 'Solomon T.', locationId: 'addis' },
+      { username: 'fert',       password: 'Fert@123',       role: 'fert',       displayName: 'Master Kassahun', locationId: 'addis' },
+      { username: 'inspector',  password: 'Inspector@123',  role: 'inspection', displayName: 'Yonas G.', locationId: 'addis' },
+      { username: 'designer',   password: 'Designer@123',   role: 'designer',   displayName: 'Elena M.', locationId: 'addis' }
+    ];
+
+    window.fillMockLogin = function() { /* removed from UI */ };
+
+    window.toggleSidebarPos = function() {
+      window.state.sidebarPos = (window.state.sidebarPos === 'left') ? 'right' : 'left';
+      var container = document.getElementById('dashLayoutContainer');
+      if (container) {
+        if (window.state.sidebarPos === 'right') {
+          container.classList.add('sidebar-right');
+        } else {
+          container.classList.remove('sidebar-right');
+        }
+      }
+    };
+
+    /* REPLICATED DABRE WALK-IN FITTING FORM LOGIC WITH ALL 13 FEMALE MEASUREMENTS */
+    window.openWalkInModal = function() {
+      var modal = document.getElementById('createWalkInModal');
+      if (modal) {
+        window.calcWalkInRemaining();
+        modal.classList.add('active');
+      }
+    };
+
+    window.closeWalkInModal = function() {
+      var modal = document.getElementById('createWalkInModal');
+      if (modal) modal.classList.remove('active');
+    };
+
+    window.switchWalkInSource = function(source) {
+      window.state.walkInGarmentSource = source;
+      var btnCol = document.getElementById('btnSourceCollection');
+      var btnDes = document.getElementById('btnSourceDesign');
+      var boxCol = document.getElementById('walkInCollectionContainer');
+      var boxDes = document.getElementById('walkInDesignContainer');
+
+      if (source === 'collection') {
+        if (btnCol) { btnCol.style.background = 'rgba(59,107,86,0.12)'; btnCol.style.borderColor = '#3B6B56'; btnCol.style.color = '#3B6B56'; }
+        if (btnDes) { btnDes.style.background = '#FFFFFF'; btnDes.style.borderColor = 'var(--obsidian-border-subtle)'; btnDes.style.color = '#55685F'; }
+        if (boxCol) boxCol.style.display = 'block';
+        if (boxDes) boxDes.style.display = 'none';
+      } else {
+        if (btnDes) { btnDes.style.background = 'rgba(59,107,86,0.12)'; btnDes.style.borderColor = '#3B6B56'; btnDes.style.color = '#3B6B56'; }
+        if (btnCol) { btnCol.style.background = '#FFFFFF'; btnCol.style.borderColor = 'var(--obsidian-border-subtle)'; btnCol.style.color = '#55685F'; }
+        if (boxDes) boxDes.style.display = 'block';
+        if (boxCol) boxCol.style.display = 'none';
+      }
+    };
+
+    window.selectWalkInCollection = function(id, name, price) {
+      window.state.walkInSelectedCollection = String(id);
+      var cards = document.querySelectorAll('.dabre-collection-grid-item');
+      for (var i = 0; i < cards.length; i++) cards[i].classList.remove('selected');
+      var card = document.getElementById('colCard-' + id);
+      if (card) card.classList.add('selected');
+
+      var priceInput = document.getElementById('walkInPrice');
+      if (priceInput && price) {
+        priceInput.value = price;
+        window.calcWalkInRemaining();
+      }
+    };
+
+    window.setWalkInGender = function(gender) {
+      window.state.walkInGender = gender;
+      var femaleGrid = document.getElementById('femaleMeasurementsGrid');
+      var maleGrid = document.getElementById('maleMeasurementsGrid');
+      var btnF = document.getElementById('btnGenderFemale');
+      var btnM = document.getElementById('btnGenderMale');
+
+      if (gender === 'female') {
+        if (femaleGrid) femaleGrid.style.display = 'grid';
+        if (maleGrid) maleGrid.style.display = 'none';
+        if (btnF) { btnF.style.background = 'rgba(59,107,86,0.12)'; btnF.style.borderColor = '#3B6B56'; btnF.style.color = '#3B6B56'; }
+        if (btnM) { btnM.style.background = '#FFFFFF'; btnM.style.borderColor = 'var(--obsidian-border-subtle)'; btnM.style.color = '#55685F'; }
+      } else {
+        if (femaleGrid) femaleGrid.style.display = 'none';
+        if (maleGrid) maleGrid.style.display = 'block';
+        if (btnM) { btnM.style.background = 'rgba(59,107,86,0.12)'; btnM.style.borderColor = '#3B6B56'; btnM.style.color = '#3B6B56'; }
+        if (btnF) { btnF.style.background = '#FFFFFF'; btnF.style.borderColor = 'var(--obsidian-border-subtle)'; btnF.style.color = '#55685F'; }
+      }
+    };
+
+    window.calcWalkInRemaining = function() {
+      var price = parseFloat(document.getElementById('walkInPrice').value) || 0;
+      var deposit = parseFloat(document.getElementById('walkInDeposit').value) || 0;
+      var remaining = Math.max(0, price - deposit);
+      var remElem = document.getElementById('walkInRemainingDisplay');
+      if (remElem) {
+        remElem.innerText = remaining.toLocaleString() + ' ETB';
+      }
+    };
+
+    window.handleWalkInSubmit = function(e) {
+      if (e) e.preventDefault();
+      
+      var clientName = document.getElementById('walkInName').value;
+      var phone = document.getElementById('walkInPhone').value;
+      var price = parseFloat(document.getElementById('walkInPrice').value) || 18500;
+      var deposit = parseFloat(document.getElementById('walkInDeposit').value) || 9250;
+      var tailor = document.getElementById('walkInTailor').value || 'Tigist B.';
+      var embroiderer = document.getElementById('walkInEmbroiderer').value || 'Solomon T.';
+      var weaver = document.getElementById('walkInFert').value || 'Master Kassahun';
+      var notes = document.getElementById('walkInNotes') ? document.getElementById('walkInNotes').value : '';
+
+      var garmentName = 'Custom Bespoke Outfit';
+      var img = 'https://lh3.googleusercontent.com/aida-public/AB6AXuD-PyaAmnOAnH9vtnDmjDWupowURb9496MeyTy6H-IUNJz4ClxWHczuFuEbuBptghgqmuIlg1FtTxK0jpA8HwSBDMfCF5N5gE8OCIMbD2FzxISEX48W341tlnew3o9Q1R2smZKOeQhmc7-HGE4X5tgacUenybeAo9BO69xRbbAUs-YztkN7t5AZsNzTPBgPhesCo9Ppu0zq6pea-Cv-_lRXrXL8kKQC4uWYsaAj-APRlMINd7gH8shAkw';
+
+      if (window.state.walkInGarmentSource === 'collection') {
+        var foundCol = window.products.find(function(p) { return String(p.id) === String(window.state.walkInSelectedCollection); });
+        if (foundCol) {
+          garmentName = foundCol.name;
+          img = foundCol.image;
+        }
+      } else {
+        garmentName = 'Custom Atelier Design Piece';
+      }
+
+      var newIdNum = Math.floor(320 + Math.random() * 600);
+      var newId = 'MAG-' + String(newIdNum).padStart(5, '0');
+
+      var gender = window.state.walkInGender || 'female';
+      var measurements = {};
+
+      if (gender === 'female') {
+        measurements = {
+          shoulder_to_bust_tip: (document.getElementById('m_s_bust').value || '28') + 'cm',
+          shoulder_to_under_bust: (document.getElementById('m_s_underbust').value || '35') + 'cm',
+          shoulder_to_waist: (document.getElementById('m_s_waist').value || '42') + 'cm',
+          waist_to_feet: (document.getElementById('m_w_feet').value || '105') + 'cm',
+          over_bust: (document.getElementById('m_overbust').value || '90') + 'cm',
+          full_bust: (document.getElementById('m_fullbust').value || '94') + 'cm',
+          under_bust: (document.getElementById('m_underbust').value || '78') + 'cm',
+          waist: (document.getElementById('m_waist').value || '76') + 'cm',
+          shoulder_width: (document.getElementById('m_shoulder').value || '40') + 'cm',
+          sleeve_length: (document.getElementById('m_sleeve').value || '60') + 'cm',
+          wrist: (document.getElementById('m_wrist').value || '16') + 'cm',
+          upper_wrist: (document.getElementById('m_upperwrist').value || '28') + 'cm',
+          ambar_length: (document.getElementById('m_ambar').value || '145') + 'cm'
+        };
+      } else {
+        measurements = {
+          shirt_length: (document.getElementById('m_shirt_len').value || '78') + 'cm',
+          chest: (document.getElementById('m_mchest').value || '104') + 'cm',
+          waist: (document.getElementById('m_mwaist').value || '88') + 'cm',
+          shoulder_width: (document.getElementById('m_mshoulder').value || '46') + 'cm',
+          sleeve_length: (document.getElementById('m_msleeve').value || '65') + 'cm',
+          trouser_length: (document.getElementById('m_tr_len').value || '102') + 'cm',
+          trouser_waist: (document.getElementById('m_tr_waist').value || '88') + 'cm',
+          hip: (document.getElementById('m_tr_hip').value || '100') + 'cm',
+          thigh: (document.getElementById('m_tr_thigh').value || '60') + 'cm',
+          leg: (document.getElementById('m_tr_leg').value || '40') + 'cm'
+        };
+      }
+
+      window.state.orders.unshift({
+        id: newId, idNum: newIdNum, clientName: clientName, phone: phone, garment: garmentName,
+        type: 'custom', typeLabel: 'WALK-IN ORDER', price: price, deposit: deposit, status: 'approved', statusLabel: 'APPROVED',
+        measurements: measurements, pattern: notes || 'Bespoke Atelier Weave', weaver: weaver, designer: 'Elena M.',
+        tailor: tailor, embroiderer: embroiderer, inspector: 'Yonas G.', currentStep: 'Tailor Prep', stepKind: 'production',
+        date: 'Aug 25, 2026 23:55', image: img
+      });
+
+      window.closeWalkInModal();
+
+      if (window.state.activeTab === 'orders') {
+        window.renderOrdersView(document.getElementById('dashboardContentArea'));
+      }
+    };
+
+    window.CUSTOM_ORDER_MEASUREMENTS = {
+      gender_options: [
+        { value: 'female', label: 'Female' },
+        { value: 'male', label: 'Male' }
+      ],
+      female: [{
+        id: null, label: null,
+        fields: [
+          { key: 'shoulder_to_bust_tip', label: 'Shoulder to bust tip' },
+          { key: 'shoulder_to_under_bust', label: 'Shoulder to under bust' },
+          { key: 'shoulder_to_waist', label: 'Shoulder to waist' },
+          { key: 'waist_to_feet', label: 'Waist to feet' },
+          { key: 'over_bust', label: 'Over bust' },
+          { key: 'full_bust', label: 'Full bust' },
+          { key: 'under_bust', label: 'Under bust' },
+          { key: 'waist', label: 'Waist' },
+          { key: 'shoulder_width', label: 'Shoulder' },
+          { key: 'sleeve_length', label: 'Sleeve' },
+          { key: 'wrist', label: 'Wrist' },
+          { key: 'upper_wrist', label: 'Upper wrist' },
+          { key: 'ambar_length', label: 'Ambar length' }
+        ]
+      }],
+      male: [
+        {
+          id: 't_shirt', label: 'T-shirt',
+          fields: [
+            { key: 'shirt_length', label: 'Length / Height' },
+            { key: 'waist', label: 'Waist' },
+            { key: 'chest', label: 'Chest' },
+            { key: 'shoulder_width', label: 'Shoulder' },
+            { key: 'sleeve_length', label: 'Sleeve' }
+          ]
+        },
+        {
+          id: 'trouser', label: 'Trouser',
+          fields: [
+            { key: 'trouser_length', label: 'Length / Height' },
+            { key: 'waist', label: 'Waist' },
+            { key: 'hip', label: 'Hip' },
+            { key: 'thigh', label: 'Thigh' },
+            { key: 'leg', label: 'Leg' }
+          ]
+        }
+      ]
+    };
+
+    window.fieldsForCustomOrderGender = function(gender) {
+      var groups = window.CUSTOM_ORDER_MEASUREMENTS[gender] || [];
+      return groups.reduce(function(acc, group) { return acc.concat(group.fields); }, []);
+    };
+
+    window.PAYMENT_DETAILS = [
+      { bank_name: 'Commercial Bank of Ethiopia', account_holder: 'Magnet Tibeb Shop', account_number: '1000234958112' }
+    ];
+
+    window.openCustomDesignModal = function() {
+      var modal = document.getElementById('customDesignDialog');
+      var formBox = document.getElementById('orderFormContainer');
+      var successBox = document.getElementById('orderReceiptContainer');
+      if (formBox) formBox.style.display = 'block';
+      if (successBox) successBox.style.display = 'none';
+
+      var pieceHidden = document.getElementById('coCollectionPiece');
+      var pieceBanner = document.getElementById('coPieceBanner');
+      if (pieceHidden) pieceHidden.value = '';
+      if (pieceBanner) { pieceBanner.style.display = 'none'; pieceBanner.innerHTML = ''; }
+
+      window.state.customOrderGender = '';
+      window.state.customOrderDesignPreviews = [];
+      window.renderCustomOrderMeasurements();
+      window.renderCustomOrderDesignPreviews();
+
+      var form = document.getElementById('customOrderForm');
+      if (form) form.reset();
+      if (pieceHidden) pieceHidden.value = '';
+      var genderSelect = document.getElementById('coGenderSelect');
+      if (genderSelect) genderSelect.value = '';
+      var loc = document.getElementById('coLocationSelect');
+      if (loc && window.MtLocations) {
+        loc.innerHTML = window.MtLocations.locations.map(function(l) {
+          return '<option value="' + l.id + '">' + l.name + '</option>';
+        }).join('');
+      }
+      if (modal) {
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    };
+
+    window.closeCustomDesignModal = function() {
+      var modal = document.getElementById('customDesignDialog');
+      if (modal) modal.classList.remove('active');
+      document.body.style.overflow = '';
+      window.state.customOrderDesignPreviews.forEach(function(p) {
+        try { URL.revokeObjectURL(p.url); } catch (e) {}
+      });
+      window.state.customOrderDesignPreviews = [];
+    };
+
+    window.setCustomOrderGender = function(gender) {
+      window.state.customOrderGender = gender || '';
+      var select = document.getElementById('coGenderSelect');
+      if (select && select.value !== gender) select.value = gender || '';
+      window.renderCustomOrderMeasurements();
+    };
+
+    window.renderCustomOrderMeasurements = function() {
+      var grid = document.getElementById('coMeasureGrid');
+      var hint = document.getElementById('coMeasureHint');
+      var guide = document.getElementById('coMeasureGuide');
+      if (!grid) return;
+      var gender = window.state.customOrderGender;
+      var groups = window.CUSTOM_ORDER_MEASUREMENTS[gender] || [];
+      if (hint) hint.style.display = groups.length ? 'none' : 'block';
+      if (guide) guide.style.display = gender === 'female' ? 'block' : 'none';
+      if (!groups.length) {
+        grid.innerHTML = '';
+        return;
+      }
+      grid.innerHTML = groups.map(function(group) {
+        var groupLabel = group.label
+          ? '<div class="co-measure-group-label">' + group.label + '</div>'
+          : '';
+        var fields = group.fields.map(function(f) {
+          return '<div class="co-measure-field">' +
+            '<label for="co_m_' + f.key + '">' + f.label + '</label>' +
+            '<div style="display:flex;align-items:center;">' +
+            '<input type="number" class="form-input" id="co_m_' + f.key + '" name="co_m_' + f.key + '" placeholder="0" min="1" max="500" step="0.1" required>' +
+            '<span class="co-measure-unit">cm</span></div></div>';
+        }).join('');
+        return '<div class="co-measure-group">' + groupLabel +
+          '<div class="co-measure-fields">' + fields + '</div></div>';
+      }).join('');
+    };
+
+    window.handleCustomOrderDesignChange = function(e) {
+      var files = Array.from(e.target.files || []);
+      files.forEach(function(file) {
+        var url = URL.createObjectURL(file);
+        window.state.customOrderDesignPreviews.push({ url: url, name: file.name });
+      });
+      window.renderCustomOrderDesignPreviews();
+      e.target.value = '';
+    };
+
+    window.renderCustomOrderDesignPreviews = function() {
+      var grid = document.getElementById('coDesignGrid');
+      if (!grid) return;
+      grid.innerHTML = window.state.customOrderDesignPreviews.map(function(p, i) {
+        return '<div class="co-design-thumb"><img src="' + p.url + '" alt=""><button type="button" onclick="removeCustomOrderDesign(' + i + ')" style="position:absolute;top:4px;right:4px;background:rgba(0,0,0,0.6);color:#fff;border:none;border-radius:4px;cursor:pointer;padding:2px 6px;font-size:12px;">&times;</button></div>';
+      }).join('');
+    };
+
+    window.removeCustomOrderDesign = function(index) {
+      var p = window.state.customOrderDesignPreviews[index];
+      if (p) try { URL.revokeObjectURL(p.url); } catch (e) {}
+      window.state.customOrderDesignPreviews.splice(index, 1);
+      window.renderCustomOrderDesignPreviews();
+    };
+
+    window.handleOrderSubmit = function(e) {
+      if (e) e.preventDefault();
+      var name = (document.getElementById('coName') || {}).value || '';
+      var phone = (document.getElementById('coPhone') || {}).value || '';
+      var piece = (document.getElementById('coCollectionPiece') || {}).value || 'Custom design';
+      var notes = (document.getElementById('coNotes') || {}).value || '';
+      var gender = window.state.customOrderGender;
+
+      if (!gender) {
+        alert('Please select a gender.');
+        return;
+      }
+      if (window.state.customOrderDesignPreviews.length === 0) {
+        alert('Please upload at least one design image.');
+        return;
+      }
+
+      var newId = 'MAG-' + String(Math.floor(10000 + Math.random() * 89999));
+      var measures = {};
+      window.fieldsForCustomOrderGender(gender).forEach(function(f) {
+        var el = document.querySelector('[name="co_m_' + f.key + '"]');
+        if (el && el.value) measures[f.key] = el.value + ' cm';
+      });
+
+      window.state.orders.unshift({
+        id: newId, idNum: Math.floor(Math.random() * 900), clientName: name, phone: phone, garment: piece, category: 'custom',
+        type: 'custom', typeLabel: 'CUSTOM INQUIRY', price: 0, deposit: 0, status: 'pending', statusLabel: 'PENDING QUOTE',
+        measurements: measures, pattern: '—', weaver: '—', designer: '—',
+        tailor: '—', embroiderer: '—', inspector: '—', currentStep: 'Awaiting quote', stepKind: 'inquiry',
+        date: new Date().toLocaleString('en-ET', { month: 'short', day: 'numeric', year: 'numeric' }),
+        image: window.state.customOrderDesignPreviews[0] ? window.state.customOrderDesignPreviews[0].url : '',
+        notes: notes
+      });
+
+      var formBox = document.getElementById('orderFormContainer');
+      if (formBox) formBox.style.display = 'none';
+
+      var receipt = document.getElementById('orderReceiptContainer');
+      if (receipt) {
+        receipt.style.display = 'block';
+        receipt.innerHTML = `
+          <div style="text-align:center; padding: 1.5rem 0;">
+            <span class="material-symbols-outlined" style="font-size:60px; color:#3B6B56;">check_circle</span>
+            <h3 class="dialog-title" style="margin-top:0.5rem;">Inquiry received</h3>
+            <p style="color:var(--text-muted); font-size:0.9rem; line-height:1.6;">Thank you, ${name}. We will review your design and measurements, then contact you with a quote — no payment required yet.</p>
+            <div style="background:var(--bg-surface); border:1px solid rgba(217,160,69,0.35); border-radius:12px; padding:1.2rem; margin:1.5rem 0;">
+              <div style="font-size:0.7rem; color:#D9A045; font-weight:800; letter-spacing:0.12em; text-transform:uppercase;">Your inquiry code</div>
+              <button type="button" onclick="copyInquiryCode('${newId}')" style="background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:0.4rem;margin:0.35rem auto 0;width:100%;">
+                <span id="coInquiryCode" style="font-family:var(--font-display); font-size:1.8rem; font-weight:800; color:#EDE8E2; letter-spacing:0.08em;">${newId}</span>
+                <span class="material-symbols-outlined" style="color:#D9A045;opacity:0.6;">content_copy</span>
+              </button>
+              <div id="coCopiedHint" style="display:none;font-size:0.8rem;color:#D9A045;font-weight:700;margin-top:0.35rem;">Copied!</div>
+              <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.5rem;">Save this code and use Track Order anytime.</div>
+            </div>
+            <button type="button" class="cta-btn-gold" style="width:100%; justify-content:center;" onclick="closeCustomDesignModal()">Done</button>
+          </div>`;
+      }
+    };
+
+    window.copyInquiryCode = function(code) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(function() {
+          var hint = document.getElementById('coCopiedHint');
+          if (hint) { hint.style.display = 'block'; setTimeout(function() { hint.style.display = 'none'; }, 2000); }
+        }).catch(function() {});
+      }
+    };
+
+    window.renderReadyMadeTotals = function() {
+      var rm = window.state.readyMade;
+      var qtyEl = document.getElementById('rmQtyValue');
+      var totalEl = document.getElementById('rmTotalLabel');
+      if (qtyEl) qtyEl.textContent = String(rm.quantity);
+      if (totalEl) totalEl.textContent = (rm.unitPrice * rm.quantity).toLocaleString() + ' ETB';
+    };
+
+    window.renderReadyMadeBankDetails = function() {
+      var box = document.getElementById('rmBankDetails');
+      if (!box) return;
+      box.innerHTML = window.PAYMENT_DETAILS.map(function(m) {
+        return '<div class="rm-bank-card">' +
+          '<div class="rm-bank-row"><span>Bank Name / Type</span><span>' + m.bank_name + '</span></div>' +
+          '<div class="rm-bank-row"><span>Account Holder</span><span>' + m.account_holder + '</span></div>' +
+          '<div class="rm-bank-row"><span>Account / Phone Number</span><span>' + m.account_number + '</span></div>' +
+          '</div>';
+      }).join('');
+    };
+
+    window.openReadyMadeOrderModal = function(productId) {
+      var product = window.products.find(function(p) { return String(p.id) === String(productId); });
+      if (!product) return;
+
+      window.state.readyMade = {
+        productId: product.id,
+        garmentName: product.name,
+        unitPrice: product.price,
+        quantity: 1,
+        receiptUrl: null,
+        receiptFileName: null
+      };
+
+      var formBox = document.getElementById('rmFormContainer');
+      var successBox = document.getElementById('rmSuccessContainer');
+      if (formBox) formBox.style.display = 'block';
+      if (successBox) { successBox.style.display = 'none'; successBox.innerHTML = ''; }
+
+      var form = document.getElementById('readyMadeForm');
+      if (form) form.reset();
+
+      var thumb = document.getElementById('rmProductThumb');
+      var nameEl = document.getElementById('rmProductName');
+      var priceEl = document.getElementById('rmUnitPrice');
+      if (thumb) { thumb.src = product.image; thumb.alt = product.name; }
+      if (nameEl) nameEl.textContent = product.name;
+      if (priceEl) priceEl.textContent = product.price.toLocaleString() + ' ETB';
+
+      var receiptName = document.getElementById('rmReceiptFileName');
+      if (receiptName) receiptName.textContent = '';
+
+      window.renderReadyMadeTotals();
+      window.renderReadyMadeBankDetails();
+
+      var modal = document.getElementById('readyMadeDialog');
+      if (modal) {
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+    };
+
+    window.closeReadyMadeOrderModal = function() {
+      var modal = document.getElementById('readyMadeDialog');
+      if (modal) modal.classList.remove('active');
+      document.body.style.overflow = '';
+      var rm = window.state.readyMade;
+      if (rm && rm.receiptUrl) try { URL.revokeObjectURL(rm.receiptUrl); } catch (e) {}
+      window.state.readyMade = { productId: null, garmentName: '', unitPrice: 0, quantity: 1, receiptUrl: null, receiptFileName: null };
+    };
+
+    window.adjustReadyMadeQty = function(delta) {
+      window.state.readyMade.quantity = Math.max(1, window.state.readyMade.quantity + delta);
+      window.renderReadyMadeTotals();
+    };
+
+    window.handleReadyMadeReceiptChange = function(e) {
+      var file = (e.target.files || [])[0];
+      var rm = window.state.readyMade;
+      if (rm.receiptUrl) try { URL.revokeObjectURL(rm.receiptUrl); } catch (err) {}
+      if (!file) {
+        rm.receiptUrl = null;
+        rm.receiptFileName = null;
+        var emptyEl = document.getElementById('rmReceiptFileName');
+        if (emptyEl) emptyEl.textContent = '';
+        return;
+      }
+      rm.receiptUrl = URL.createObjectURL(file);
+      rm.receiptFileName = file.name;
+      var el = document.getElementById('rmReceiptFileName');
+      if (el) el.textContent = file.name;
+    };
+
+    window.handleReadyMadeSubmit = function(e) {
+      if (e) e.preventDefault();
+      var rm = window.state.readyMade;
+      var name = (document.getElementById('rmCustomerName') || {}).value || '';
+      var phone = (document.getElementById('rmCustomerPhone') || {}).value || '';
+
+      if (!rm.receiptFileName) {
+        alert('Please upload a screenshot of your bank transfer payment receipt.');
+        return;
+      }
+
+      var newId = 'MAG-' + String(Math.floor(10000 + Math.random() * 89999));
+      var total = rm.unitPrice * rm.quantity;
+      var product = window.products.find(function(p) { return String(p.id) === String(rm.productId); });
+
+      window.state.orders.unshift({
+        id: newId, idNum: Math.floor(Math.random() * 900), clientName: name, phone: phone, garment: rm.garmentName,
+        type: 'ready_made', typeLabel: 'READY-MADE', price: total, deposit: total, status: 'pending',
+        statusLabel: 'PENDING PAYMENT VERIFICATION',
+        measurements: { quantity: String(rm.quantity) }, pattern: '—', weaver: '—', designer: '—',
+        tailor: '—', embroiderer: '—', inspector: '—', currentStep: 'Awaiting payment verification', stepKind: 'order',
+        date: new Date().toLocaleString('en-ET', { month: 'short', day: 'numeric', year: 'numeric' }),
+        image: product ? product.image : '', notes: 'Ready-made order × ' + rm.quantity
+      });
+
+      var formBox = document.getElementById('rmFormContainer');
+      if (formBox) formBox.style.display = 'none';
+      var success = document.getElementById('rmSuccessContainer');
+      if (success) {
+        success.style.display = 'block';
+        success.innerHTML = `
+          <div style="text-align:center; padding:1.5rem 0;">
+            <span class="material-symbols-outlined" style="font-size:60px; color:#3B6B56;">check_circle</span>
+            <h3 class="dialog-title" style="margin-top:0.5rem;">Order Submitted!</h3>
+            <div style="background:var(--bg-surface); border-radius:12px; padding:1.2rem; margin:1.5rem 0;">
+              <div style="font-size:0.7rem; color:#D9A045; font-weight:800; letter-spacing:0.12em; text-transform:uppercase;">Your Order ID</div>
+              <button type="button" onclick="copyInquiryCode('${newId}')" style="background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:0.4rem;margin:0.35rem auto 0;width:100%;">
+                <span style="font-family:var(--font-display); font-size:1.8rem; font-weight:800; color:#EDE8E2; letter-spacing:0.08em;">${newId}</span>
+                <span class="material-symbols-outlined" style="color:#D9A045;opacity:0.6;">content_copy</span>
+              </button>
+            </div>
+            <div style="background:rgba(217,160,69,0.12); border:1px solid rgba(217,160,69,0.35); border-radius:8px; padding:0.85rem; font-size:0.82rem; line-height:1.6; color:#EDE8E2; margin-bottom:1.25rem;">
+              Your order is waiting for admin payment verification. Use <strong>Track Order</strong> in the header anytime.
+            </div>
+            <button type="button" class="cta-btn-gold" style="width:100%; justify-content:center;" onclick="closeReadyMadeOrderModal()">Done</button>
+          </div>`;
+      }
+    };
+
+    window.openTrackModal = function() {
+      var modal = document.getElementById('trackDialog');
+      var box = document.getElementById('trackResultBox');
+      if (box) box.innerHTML = '';
+      if (modal) modal.classList.add('active');
+    };
+
+    window.closeTrackModal = function() {
+      var modal = document.getElementById('trackDialog');
+      if (modal) modal.classList.remove('active');
+    };
+
+    window.handleAuthSubmit = function(e) {
+      if (e) e.preventDefault();
+      var u = document.getElementById('authUsername');
+      var p = document.getElementById('authPassword');
+      var username = u ? u.value.trim().toLowerCase() : '';
+      var password = p ? p.value : '';
+      var err = document.getElementById('authError');
+
+      var matched = null;
+      for (var i = 0; i < window.MOCK_USERS.length; i++) {
+        if (window.MOCK_USERS[i].username.toLowerCase() === username && window.MOCK_USERS[i].password === password) {
+          matched = window.MOCK_USERS[i];
+          break;
+        }
+      }
+
+      if (!matched) {
+        if (err) {
+          err.style.display = 'block';
+          err.textContent = 'Invalid email or password.';
+        }
+        return;
+      }
+
+      if (err) err.style.display = 'none';
+      try {
+        sessionStorage.setItem('mt_session', JSON.stringify({
+          username: matched.username,
+          displayName: matched.displayName,
+          role: matched.role,
+          locationId: matched.locationId || 'addis'
+        }));
+      } catch (ex) {}
+
+      window.state.currentUser = matched.displayName;
+      window.loginRole(matched.role);
+    };
+
+    window.loginRole = function(role) {
+      window.state.currentRole = role;
+      window.closeAuthModal();
+
+      if (role === 'admin') {
+        window.location.href = 'admin/index.html';
+        return;
+      }
+
+      var workshopRoles = ['tailor', 'embroider', 'fert', 'inspection', 'designer'];
+      if (workshopRoles.indexOf(role) !== -1) {
+        window.location.href = 'workshop/index.html';
+      }
+    };
+
+    window.closeDashboard = function() {
+      var overlay = document.getElementById('atelierDashboardOverlay');
+      if (overlay) overlay.classList.remove('active');
+    };
+
+    window.switchDashboardTab = function(tab, btn) {
+      window.state.activeTab = tab;
+      var buttons = document.querySelectorAll('.dash-sidebar-link');
+      for (var i = 0; i < buttons.length; i++) buttons[i].classList.remove('active');
+      if (btn) btn.classList.add('active');
+      window.renderDashboardContent();
+    };
+
+    window.renderProducts = function() {
+      var grid = document.getElementById('productsGrid');
+      if (!grid) return;
+
+      var filtered = window.state.activeFilter === 'all' 
+        ? window.products 
+        : window.products.filter(function(p) { return p.category === window.state.activeFilter; });
+
+      grid.innerHTML = filtered.map(function(p) {
+        return `
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <img src="${p.image}" alt="${p.name}" class="product-img">
+              <button class="wishlist-btn" title="Add to Wishlist">
+                <span class="material-symbols-outlined" style="font-size:18px;">favorite</span>
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">${p.category.toUpperCase()} • HAND-WOVEN</span>
+              <h3 class="product-name">${p.name}</h3>
+              <div class="product-rating">
+                <span class="material-symbols-outlined" style="font-size:16px;">star</span>
+                <span>${p.rating} (Atelier Verified)</span>
+              </div>
+              <div class="product-price">${p.price.toLocaleString()} ETB</div>
+              <button type="button" class="product-order-btn" data-product-id="${p.id}">
+                Order Now
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    };
+
+    window.filterProducts = function(category, btn) {
+      window.state.activeFilter = category;
+      var pills = document.querySelectorAll('.filter-btn');
+      for (var i = 0; i < pills.length; i++) pills[i].classList.remove('active');
+      if (btn) btn.classList.add('active');
+      window.renderProducts();
+    };
+
+    window.setupCarousel = function() {
+      var cards = document.querySelectorAll('.spotlight-card');
+      var prevBtn = document.getElementById('heroPrevBtn');
+      var nextBtn = document.getElementById('heroNextBtn');
+      if (!cards.length) return;
+
+      function updateCarousel() {
+        for (var i = 0; i < cards.length; i++) {
+          cards[i].classList.remove('active', 'next', 'prev');
+          if (i === window.state.currentCardIndex) {
+            cards[i].classList.add('active');
+          } else if (i === (window.state.currentCardIndex + 1) % cards.length) {
+            cards[i].classList.add('next');
+          } else {
+            cards[i].classList.add('prev');
+          }
+        }
+      }
+
+      if (prevBtn) prevBtn.onclick = function() {
+        window.state.currentCardIndex = (window.state.currentCardIndex - 1 + cards.length) % cards.length;
+        updateCarousel();
+      };
+
+      if (nextBtn) nextBtn.onclick = function() {
+        window.state.currentCardIndex = (window.state.currentCardIndex + 1) % cards.length;
+        updateCarousel();
+      };
+    };
+
+    window.setupScrollEffects = function() {
+      var header = document.getElementById('siteHeader');
+      window.onscroll = function() {
+        if (header) {
+          if (window.scrollY > 40) {
+            header.classList.add('scrolled');
+          } else {
+            header.classList.remove('scrolled');
+          }
+        }
+      };
+    };
+
+    window.handleTrackSearch = function(e) {
+      if (e) e.preventDefault();
+      var query = document.getElementById('trackInput').value.trim().toUpperCase();
+      var found = window.state.orders.find(function(o) { return o.id === query; });
+      var resultBox = document.getElementById('trackResultBox');
+
+      if (!resultBox) return;
+
+      if (found) {
+        resultBox.innerHTML = `
+          <div style="background:var(--bg-surface); border:1px solid rgba(217,160,69,0.35); border-radius:14px; padding:1.2rem; margin-top:1.5rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div>
+                <span class="status-badge badge-cutting">${found.statusLabel}</span>
+                <h4 style="font-family:var(--font-display); font-size:1.2rem; color:#EDE8E2; margin-top:0.4rem;">${found.garment}</h4>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:0.7rem; color:#D9A045; font-weight:800;">CLIENT</div>
+                <div style="font-size:0.9rem; color:#EDE8E2;">${found.clientName}</div>
+              </div>
+            </div>
+            <div style="margin-top:1rem; border-top:1px dashed rgba(217,160,69,0.25); padding-top:0.8rem; font-size:0.8rem; color:var(--text-muted);">
+              <div>Weaver: ${found.weaver} | Designer: ${found.designer}</div>
+              <div>Pattern: ${found.pattern}</div>
+              <div>Status: <strong style="color:#D9A045;">${found.currentStep}</strong></div>
+            </div>
+          </div>
+        `;
+      } else {
+        resultBox.innerHTML = `
+          <div style="color:#D9A045; font-size:0.85rem; text-align:center; padding:1rem; margin-top:1rem; background:rgba(217,160,69,0.1); border-radius:10px;">
+            Order ID "${query}" not found. Try MAG-00260 or MAG-00272.
+          </div>
+        `;
+      }
+    };
+
+    /* --- DYNAMIC RENDER ROUTER FOR ALL TABS --- */
+    window.renderDashboardContent = function() {
+      var area = document.getElementById('dashboardContentArea');
+      if (!area) return;
+
+      var tab = window.state.activeTab || 'orders';
+
+      if (tab === 'overview' || tab === 'dashboard') {
+        window.renderAdminDashboard(area);
+      } else if (tab === 'orders') {
+        window.renderOrdersView(area);
+      } else if (tab === 'analytics' || tab === 'reports') {
+        window.renderReportsView(area);
+      } else if (tab === 'collections') {
+        window.renderCollectionsView(area);
+      } else if (tab === 'store') {
+        window.renderStoreView(area);
+      } else if (tab === 'tasks' || tab === 'staff') {
+        window.renderStaffView(area);
+      } else if (tab === 'settings') {
+        window.renderSettingsView(area);
+      } else {
+        window.renderOrdersView(area);
+      }
+    };
+
+    /* 1. DASHBOARD OVERVIEW */
+    window.renderAdminDashboard = function(container) {
+      container.innerHTML = `
+        <div style="padding: 2.5rem; overflow-y: auto; flex: 1; background: #EAEFE9;">
+          <div style="display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 2rem;">
+            <div>
+              <h1 style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 800; color: #1F2D26; line-height: 1.1;">
+                Admin Dashboard
+              </h1>
+              <p style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.22em; color: #55685F; text-transform: uppercase; margin-top: 0.6rem;">
+                — ORDERS, PAYMENTS, FITTINGS, AND STOCK THAT NEED ATTENTION TODAY
+              </p>
+            </div>
+            <button type="button" class="cta-btn-gold" style="padding: 0.75rem 1.5rem; font-size: 0.75rem;" onclick="openWalkInModal()">
+              <span class="material-symbols-outlined" style="font-size:18px;">person_add</span>
+              CREATE WALK-IN FITTING
+            </button>
+          </div>
+
+          <div style="margin-bottom: 2.5rem;">
+            <h3 style="font-family: var(--font-display); font-size: 1.15rem; color: #1F2D26; margin-bottom: 1rem;">Needs attention</h3>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem;">
+              <div style="background: #FFFFFF; border: 1px solid var(--obsidian-border); border-radius: 12px; padding: 1.2rem 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; gap: 0.9rem;">
+                  <span class="material-symbols-outlined" style="color: #D9A045; font-size: 24px;">payments</span>
+                  <div>
+                    <div style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.15em; color: #D9A045; text-transform: uppercase;">PENDING PAYMENTS</div>
+                    <div style="font-size: 0.75rem; color: #55685F; margin-top: 2px;">Awaiting review</div>
+                  </div>
+                </div>
+                <div style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: #1F2D26;">0</div>
+              </div>
+
+              <div style="background: #FDF0F0; border: 1px solid #F0B8B8; border-radius: 12px; padding: 1.2rem 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; gap: 0.9rem;">
+                  <span class="material-symbols-outlined" style="color: #C62828; font-size: 24px;">inventory_2</span>
+                  <div>
+                    <div style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.15em; color: #C62828; text-transform: uppercase;">OUT OF STOCK</div>
+                    <div style="font-size: 0.75rem; color: #55685F; margin-top: 2px;">Restock needed</div>
+                  </div>
+                </div>
+                <div style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: #C62828;">1</div>
+              </div>
+
+              <div style="background: #FFFFFF; border: 1px solid var(--obsidian-border); border-radius: 12px; padding: 1.2rem 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; gap: 0.9rem;">
+                  <span class="material-symbols-outlined" style="color: #D9A045; font-size: 24px;">engineering</span>
+                  <div>
+                    <div style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.15em; color: #D9A045; text-transform: uppercase;">UNASSIGNED PRODUCTION</div>
+                    <div style="font-size: 0.75rem; color: #55685F; margin-top: 2px;">Needs staff</div>
+                  </div>
+                </div>
+                <div style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: #1F2D26;">0</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    };
+
+    /* 2. REPLICATED ORDERS MANAGEMENT TAB */
+    window.renderOrdersView = function(container) {
+      var allOrders = window.state.orders;
+      var filter = window.state.ordersFilter || 'all';
+      var search = (window.state.ordersSearch || '').toLowerCase();
+
+      // Counts calculation
+      var counts = {
+        total: allOrders.length,
+        pending: allOrders.filter(function(o) { return o.status === 'pending'; }).length,
+        quoted: allOrders.filter(function(o) { return o.status === 'quoted'; }).length,
+        approved: allOrders.filter(function(o) { return o.status === 'approved'; }).length,
+        in_production: allOrders.filter(function(o) { return o.status === 'in_production'; }).length,
+        inspection_completed: allOrders.filter(function(o) { return o.status === 'inspection_completed'; }).length,
+        completed: allOrders.filter(function(o) { return o.status === 'completed'; }).length,
+        rejected: allOrders.filter(function(o) { return o.status === 'rejected'; }).length
+      };
+
+      // Filtered orders array
+      var filtered = allOrders.filter(function(o) {
+        var matchesStatus = (filter === 'all') || (o.status === filter);
+        var matchesSearch = !search || 
+          o.id.toLowerCase().indexOf(search) !== -1 || 
+          o.clientName.toLowerCase().indexOf(search) !== -1 ||
+          o.garment.toLowerCase().indexOf(search) !== -1 ||
+          o.phone.indexOf(search) !== -1;
+        return matchesStatus && matchesSearch;
+      });
+
+      container.innerHTML = `
+        <div style="padding: 2.2rem 2.5rem; overflow-y: auto; flex: 1; background: #EAEFE9;">
+          
+          <!-- Page Header -->
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.8rem; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <h1 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: #1F2D26; line-height: 1.1;">
+                Order Management
+              </h1>
+              <p style="font-size: 0.75rem; color: #55685F; font-weight: 600; margin-top: 0.4rem;">
+                Track inquiries, approved orders, production steps, and completed client outfits
+              </p>
+            </div>
+
+            <!-- Single Primary Action Button (Walk-In Fitting) -->
+            <div>
+              <button type="button" class="cta-btn-gold" style="padding: 0.7rem 1.4rem; font-size: 0.75rem;" onclick="openWalkInModal()">
+                <span class="material-symbols-outlined" style="font-size:18px;">person_add</span>
+                <span>+ Create Walk-in Order</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 8 Filter Stat Cards Grid -->
+          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.8rem;">
+            
+            <div class="dabre-stat-card ${filter === 'all' ? 'active' : ''}" onclick="window.filterOrdersByStatus('all')">
+              <div>
+                <div class="dabre-stat-label">TOTAL ORDERS</div>
+                <div class="dabre-stat-value">${counts.total}</div>
+              </div>
+              <div class="dabre-stat-icon"><span class="material-symbols-outlined">shopping_bag</span></div>
+            </div>
+
+            <div class="dabre-stat-card ${filter === 'pending' ? 'active' : ''}" onclick="window.filterOrdersByStatus('pending')">
+              <div>
+                <div class="dabre-stat-label" style="color: #D9A045;">PENDING ORDERS</div>
+                <div class="dabre-stat-value" style="color: #D9A045;">${counts.pending}</div>
+              </div>
+              <div class="dabre-stat-icon" style="background: rgba(217,160,69,0.15); color: #D9A045;"><span class="material-symbols-outlined">schedule</span></div>
+            </div>
+
+            <div class="dabre-stat-card ${filter === 'quoted' ? 'active' : ''}" onclick="window.filterOrdersByStatus('quoted')">
+              <div>
+                <div class="dabre-stat-label">QUOTED ORDERS</div>
+                <div class="dabre-stat-value">${counts.quoted}</div>
+              </div>
+              <div class="dabre-stat-icon"><span class="material-symbols-outlined">request_quote</span></div>
+            </div>
+
+            <div class="dabre-stat-card ${filter === 'approved' ? 'active' : ''}" onclick="window.filterOrdersByStatus('approved')">
+              <div>
+                <div class="dabre-stat-label" style="color: #3B6B56;">APPROVED ORDERS</div>
+                <div class="dabre-stat-value" style="color: #3B6B56;">${counts.approved}</div>
+              </div>
+              <div class="dabre-stat-icon" style="background: rgba(59,107,86,0.15); color: #3B6B56;"><span class="material-symbols-outlined">check_circle</span></div>
+            </div>
+
+            <div class="dabre-stat-card ${filter === 'in_production' ? 'active' : ''}" onclick="window.filterOrdersByStatus('in_production')">
+              <div>
+                <div class="dabre-stat-label">IN PRODUCTION</div>
+                <div class="dabre-stat-value">${counts.in_production}</div>
+              </div>
+              <div class="dabre-stat-icon"><span class="material-symbols-outlined">engineering</span></div>
+            </div>
+
+            <div class="dabre-stat-card ${filter === 'inspection_completed' ? 'active' : ''}" onclick="window.filterOrdersByStatus('inspection_completed')">
+              <div>
+                <div class="dabre-stat-label">INSPECTION COMPLETED</div>
+                <div class="dabre-stat-value">${counts.inspection_completed}</div>
+              </div>
+              <div class="dabre-stat-icon"><span class="material-symbols-outlined">fact_check</span></div>
+            </div>
+
+            <div class="dabre-stat-card ${filter === 'completed' ? 'active' : ''}" onclick="window.filterOrdersByStatus('completed')">
+              <div>
+                <div class="dabre-stat-label" style="color: #2E7D32;">COMPLETED</div>
+                <div class="dabre-stat-value" style="color: #2E7D32;">${counts.completed}</div>
+              </div>
+              <div class="dabre-stat-icon" style="background: rgba(46,125,50,0.15); color: #2E7D32;"><span class="material-symbols-outlined">task_alt</span></div>
+            </div>
+
+            <div class="dabre-stat-card ${filter === 'rejected' ? 'active' : ''}" onclick="window.filterOrdersByStatus('rejected')">
+              <div>
+                <div class="dabre-stat-label" style="color: #C62828;">REJECTED ORDERS</div>
+                <div class="dabre-stat-value" style="color: #C62828;">${counts.rejected}</div>
+              </div>
+              <div class="dabre-stat-icon" style="background: rgba(198,40,40,0.15); color: #C62828;"><span class="material-symbols-outlined">cancel</span></div>
+            </div>
+
+          </div>
+
+          <!-- Search & Filter Bar -->
+          <div style="background: #F3F7F2; border: 1px solid var(--obsidian-border); border-radius: 12px; padding: 1rem 1.2rem; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+            <div style="display: flex; align-items: center; gap: 0.8rem; flex: 1;">
+              <span class="material-symbols-outlined" style="color: #55685F;">search</span>
+              <input type="text" placeholder="Search by order code, customer name, phone or garment..." value="${window.state.ordersSearch || ''}" oninput="window.setOrdersSearch(this.value)" style="width: 100%; background: transparent; border: none; outline: none; font-size: 0.85rem; color: #1F2D26;">
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+              <span style="font-size: 0.72rem; font-weight: 700; color: #55685F;">Showing ${filtered.length} of ${allOrders.length} orders</span>
+            </div>
+          </div>
+
+          <!-- Orders Directory List -->
+          <div style="background: #F3F7F2; border: 1px solid var(--obsidian-border); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-card);">
+            
+            <div style="padding: 1rem 1.4rem; border-bottom: 1px solid var(--obsidian-border-subtle); display: flex; align-items: center; justify-content: space-between;">
+              <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: #1F2D26; font-weight: 700;">
+                ${filter === 'pending' ? 'Pending Orders' : filter === 'approved' ? 'Approved Orders' : filter === 'in_production' ? 'In Production' : 'Orders Directory'}
+              </h3>
+              <span style="font-size: 0.7rem; font-weight: 800; letter-spacing: 0.15em; color: #55685F; text-transform: uppercase;">
+                ${filtered.length} ${filtered.length === 1 ? 'ORDER' : 'ORDERS'}
+              </span>
+            </div>
+
+            <div style="display: flex; flex-direction: column;">
+              ${filtered.length === 0 ? `
+                <div style="padding: 3rem; text-align: center; color: #55685F;">
+                  <span class="material-symbols-outlined" style="font-size: 48px; color: #3B6B56;">receipt_long</span>
+                  <div style="font-size: 1rem; font-weight: 700; margin-top: 0.5rem;">No orders found</div>
+                  <div style="font-size: 0.8rem; margin-top: 0.2rem;">Try adjusting your status filter or search query.</div>
+                </div>
+              ` : filtered.map(function(o) {
+                return `
+                  <div class="dabre-order-row" onclick="window.viewOrderDetail('${o.id}')">
+                    
+                    <div style="display: flex; align-items: center; gap: 1.2rem; flex: 1; min-width: 0;">
+                      <img src="${o.image}" alt="${o.garment}" style="width: 48px; height: 48px; border-radius: 8px; object-fit: cover; border: 1px solid var(--obsidian-border-subtle);">
+                      
+                      <div style="min-width: 0; flex: 1;">
+                        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                          <span style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; color: #3B6B56;">
+                            ${o.id}
+                          </span>
+                          
+                          <span style="background: rgba(59,107,86,0.12); color: #3B6B56; font-size: 0.65rem; font-weight: 800; padding: 2px 6px; border-radius: 4px; letter-spacing: 0.08em;">
+                            ${o.typeLabel}
+                          </span>
+
+                          <span style="background: ${o.status === 'in_production' ? 'rgba(59,107,86,0.15)' : 'rgba(217,160,69,0.18)'}; color: ${o.status === 'in_production' ? '#3B6B56' : '#B37D28'}; font-size: 0.65rem; font-weight: 800; padding: 2px 6px; border-radius: 4px; letter-spacing: 0.08em;">
+                            ${o.statusLabel}
+                          </span>
+                        </div>
+
+                        <div style="font-size: 0.9rem; font-weight: 700; color: #1F2D26; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                          ${o.clientName} <span style="font-weight:400; color:#55685F;">· ${o.garment}</span>
+                        </div>
+
+                        <div style="font-size: 0.75rem; color: #55685F; margin-top: 2px;">
+                          <strong>${o.price.toLocaleString()} ETB</strong> · ${o.phone} · ${o.date}
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Step Pill Action -->
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                      <span class="step-pill ${o.stepKind}">
+                        <span class="material-symbols-outlined" style="font-size: 14px;">${o.stepKind === 'completed' ? 'check_circle' : o.stepKind === 'payment' ? 'payments' : 'progress_activity'}</span>
+                        <span>${o.currentStep}</span>
+                      </span>
+
+                      <button type="button" class="pill-btn-outline" style="padding: 0.35rem 0.8rem; font-size: 0.7rem;" onclick="event.stopPropagation(); window.viewOrderDetail('${o.id}')">
+                        View Details
+                      </button>
+                    </div>
+
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+          </div>
+
+        </div>
+      `;
+    };
+
+    /* Helper JS Functions for Orders Filtering */
+    window.filterOrdersByStatus = function(status) {
+      window.state.ordersFilter = status;
+      window.renderOrdersView(document.getElementById('dashboardContentArea'));
+    };
+
+    window.setOrdersSearch = function(val) {
+      window.state.ordersSearch = val;
+      window.renderOrdersView(document.getElementById('dashboardContentArea'));
+    };
+
+    window.viewOrderDetail = function(orderId) {
+      var found = window.state.orders.find(function(o) { return o.id === orderId; });
+      if (!found) return;
+
+      var modal = document.getElementById('orderDetailModal');
+      var content = document.getElementById('orderDetailContent');
+      if (!modal || !content) return;
+
+      content.innerHTML = `
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; border-bottom: 1px solid var(--obsidian-border-subtle); padding-bottom: 1rem;">
+          <div>
+            <span style="font-size: 0.7rem; font-weight: 800; color: #3B6B56; letter-spacing: 0.2em; text-transform: uppercase;">ORDER SPECIFICATION</span>
+            <h2 style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: #1F2D26;">${found.id}</h2>
+            <div style="font-size: 0.85rem; color: #55685F;">${found.garment} (${found.typeLabel})</div>
+          </div>
+          <span class="step-pill ${found.stepKind}" style="font-size: 0.75rem; padding: 0.4rem 0.8rem;">
+            ${found.currentStep}
+          </span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+          <div style="background: #EAEFE9; padding: 1.2rem; border-radius: 12px; border: 1px solid var(--obsidian-border-subtle);">
+            <h4 style="font-family: var(--font-display); font-size: 0.95rem; color: #3B6B56; margin-bottom: 0.6rem;">CLIENT INFORMATION</h4>
+            <div style="font-size: 0.85rem; color: #1F2D26; line-height: 1.6;">
+              <div><strong>Name:</strong> ${found.clientName}</div>
+              <div><strong>Phone:</strong> ${found.phone}</div>
+              <div><strong>Order Date:</strong> ${found.date}</div>
+              <div><strong>Total Price:</strong> <span style="color:#3B6B56; font-weight:800;">${found.price.toLocaleString()} ETB</span></div>
+              <div><strong>Down Payment:</strong> ${found.deposit ? found.deposit.toLocaleString() + ' ETB' : '—'}</div>
+              <div><strong>Remaining Balance:</strong> <strong style="color:#B37D28;">${found.deposit ? Math.max(0, found.price - found.deposit).toLocaleString() + ' ETB' : '0 ETB'}</strong></div>
+            </div>
+          </div>
+
+          <div style="background: #EAEFE9; padding: 1.2rem; border-radius: 12px; border: 1px solid var(--obsidian-border-subtle);">
+            <h4 style="font-family: var(--font-display); font-size: 0.95rem; color: #3B6B56; margin-bottom: 0.6rem;">ASSIGNED ARTISAN STAFF</h4>
+            <div style="font-size: 0.85rem; color: #1F2D26; line-height: 1.6;">
+              <div><strong>Weaver:</strong> ${found.weaver}</div>
+              <div><strong>Designer:</strong> ${found.designer}</div>
+              <div><strong>Tailor:</strong> ${found.tailor}</div>
+              <div><strong>Embroiderer:</strong> ${found.embroiderer}</div>
+              <div><strong>QC Inspector:</strong> ${found.inspector}</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: #EAEFE9; padding: 1.2rem; border-radius: 12px; border: 1px solid var(--obsidian-border-subtle); margin-bottom: 1.5rem;">
+          <h4 style="font-family: var(--font-display); font-size: 0.95rem; color: #3B6B56; margin-bottom: 0.6rem;">CLIENT TAILORING MEASUREMENTS</h4>
+          <div style="display: flex; gap: 1.2rem; flex-wrap: wrap; font-size: 0.8rem; color: #1F2D26;">
+            ${Object.keys(found.measurements).map(function(k) {
+              return `<div style="background:#FFF; padding:4px 8px; border-radius:6px; border:1px solid rgba(59,107,86,0.2);"><span style="text-transform:capitalize; color:#55685F; font-size:0.65rem; font-weight:800; display:block;">${k.replace(/_/g, ' ')}</span> <strong>${found.measurements[k]}</strong></div>`;
+            }).join('')}
+          </div>
+        </div>
+
+        <div style="text-align: right;">
+          <button type="button" class="cta-btn-gold" style="padding: 0.6rem 1.4rem; font-size: 0.75rem;" onclick="document.getElementById('orderDetailModal').classList.remove('active')">
+            Close Order Details
+          </button>
+        </div>
+      `;
+
+      modal.classList.add('active');
+    };
+
+    /* 3. REPORTS TAB VIEW */
+    window.renderReportsView = function(container) {
+      container.innerHTML = `
+        <div style="padding: 2.5rem; overflow-y: auto; flex: 1; background: #EAEFE9;">
+          <div style="margin-bottom: 2rem;">
+            <h1 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: #1F2D26;">
+              Financial & Atelier Reports
+            </h1>
+            <p style="font-size: 0.72rem; color: #55685F; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 0.5rem;">
+              — MONTHLY REVENUE & ATELIER EFFICIENCY AUDIT
+            </p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2rem;">
+            <div style="background:#FFFFFF; border:1px solid var(--obsidian-border); border-radius:16px; padding:1.5rem;">
+              <div style="font-size:0.7rem; font-weight:800; color:#55685F; text-transform:uppercase;">Monthly Volume</div>
+              <div style="font-family:var(--font-display); font-size:1.8rem; font-weight:800; color:#3B6B56; margin-top:4px;">142,500 ETB</div>
+            </div>
+            <div style="background:#FFFFFF; border:1px solid var(--obsidian-border); border-radius:16px; padding:1.5rem;">
+              <div style="font-size:0.7rem; font-weight:800; color:#55685F; text-transform:uppercase;">Production Velocity</div>
+              <div style="font-family:var(--font-display); font-size:1.8rem; font-weight:800; color:#3B6B56; margin-top:4px;">4.2 Days / Piece</div>
+            </div>
+            <div style="background:#FFFFFF; border:1px solid var(--obsidian-border); border-radius:16px; padding:1.5rem;">
+              <div style="font-size:0.7rem; font-weight:800; color:#55685F; text-transform:uppercase;">Audit Accuracy</div>
+              <div style="font-family:var(--font-display); font-size:1.8rem; font-weight:800; color:#3B6B56; margin-top:4px;">99.8% Passed</div>
+            </div>
+          </div>
+        </div>
+      `;
+    };
+
+    /* 4. COLLECTIONS TAB VIEW */
+    window.renderCollectionsView = function(container) {
+      container.innerHTML = `
+        <div style="padding: 2.5rem; overflow-y: auto; flex: 1; background: #EAEFE9;">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 2rem;">
+            <div>
+              <h1 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: #1F2D26;">
+                Royal Couture Collections
+              </h1>
+              <p style="font-size: 0.72rem; color: #55685F; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 0.5rem;">
+                — ATELIER HARVEST & HAND-WOVEN HABESHA CATALOGUE
+              </p>
+            </div>
+            <button type="button" class="cta-btn-gold" style="padding: 0.65rem 1.3rem; font-size: 0.75rem;" onclick="openCustomDesignModal()">
+              + Custom Design Inquiry
+            </button>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+            ${window.products.map(function(p) {
+              return `
+                <div style="background: #FFFFFF; border: 1px solid var(--obsidian-border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-card);">
+                  <div style="height: 220px; overflow: hidden;">
+                    <img src="${p.image}" alt="${p.name}" style="width: 100%; height: 100%; object-fit: cover;">
+                  </div>
+                  <div style="padding: 1.2rem;">
+                    <div style="font-size: 0.65rem; font-weight: 800; color: #3B6B56; letter-spacing: 0.2em; text-transform: uppercase;">${p.category}</div>
+                    <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: #1F2D26; margin: 0.3rem 0;">${p.name}</h3>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                      <span style="font-weight: 800; color: #3B6B56; font-size: 1.1rem;">${p.price.toLocaleString()} ETB</span>
+                      <button type="button" class="pill-btn-outline" style="padding: 0.3rem 0.7rem; font-size: 0.7rem;" onclick="openReadyMadeOrderModal(${p.id})">
+                        Order Now
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    };
+
+    /* 5. STORE TAB VIEW */
+    window.renderStoreView = function(container) {
+      container.innerHTML = `
+        <div style="padding: 2.5rem; overflow-y: auto; flex: 1; background: #EAEFE9;">
+          <div style="margin-bottom: 2rem;">
+            <h1 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: #1F2D26;">
+              Materials & Fabric Store Inventory
+            </h1>
+            <p style="font-size: 0.72rem; color: #55685F; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 0.5rem;">
+              — ORGANIC COTTON, GOLD LEAF & SILK SPOOLS IN STOCK
+            </p>
+          </div>
+
+          <div style="background: #F3F7F2; border: 1px solid var(--obsidian-border); border-radius: 16px; padding: 1.5rem;">
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th>Material Code</th>
+                  <th>Fabric / Thread Name</th>
+                  <th>Stock Quantity</th>
+                  <th>Status</th>
+                  <th>Supplier</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>MAT-001</strong></td>
+                  <td>High-Altitude Ethiopian Organic Cotton</td>
+                  <td>45 Bolts</td>
+                  <td><span class="status-badge badge-ready">In Stock</span></td>
+                  <td>Gonder Weaver Union</td>
+                </tr>
+                <tr>
+                  <td><strong>MAT-002</strong></td>
+                  <td>24K Pure Imperial Gold Leaf Thread</td>
+                  <td>18 Spools</td>
+                  <td><span class="status-badge badge-ready">In Stock</span></td>
+                  <td>Addis Gold Guild</td>
+                </tr>
+                <tr>
+                  <td><strong>MAT-003</strong></td>
+                  <td>Deep Crimson Silk Embroidery Thread</td>
+                  <td>2 Spools</td>
+                  <td><span class="status-badge" style="background:#FDF0F0; color:#C62828; border:1px solid #F0B8B8;">LOW STOCK ALERT</span></td>
+                  <td>Shewa Silk Mill</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    };
+
+    /* 6. STAFF TAB VIEW */
+    window.renderStaffView = function(container) {
+      container.innerHTML = `
+        <div style="padding: 2.5rem; overflow-y: auto; flex: 1; background: #EAEFE9;">
+          <div style="margin-bottom: 2rem;">
+            <h1 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: #1F2D26;">
+              Atelier Artisans & Master Staff
+            </h1>
+            <p style="font-size: 0.72rem; color: #55685F; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 0.5rem;">
+              — SHEMANE WEAVERS, TAILORS & QUALITY AUDITORS DIRECTORY
+            </p>
+          </div>
+
+          <div style="background: #F3F7F2; border: 1px solid var(--obsidian-border); border-radius: 16px; padding: 1.5rem;">
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th>Staff ID</th>
+                  <th>Artisan Name</th>
+                  <th>Specialty Role</th>
+                  <th>Workload</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>STF-101</strong></td>
+                  <td>Master Kassahun</td>
+                  <td>Master Shemane Weaver</td>
+                  <td>4 Active Looms</td>
+                  <td><span class="status-badge badge-weaving">On Duty</span></td>
+                </tr>
+                <tr>
+                  <td><strong>STF-102</strong></td>
+                  <td>Master Haile</td>
+                  <td>Senior Loom Weaver</td>
+                  <td>3 Active Looms</td>
+                  <td><span class="status-badge badge-weaving">On Duty</span></td>
+                </tr>
+                <tr>
+                  <td><strong>STF-103</strong></td>
+                  <td>Elena M.</td>
+                  <td>Lead Fashion Designer</td>
+                  <td>8 Motif Designs</td>
+                  <td><span class="status-badge badge-ready">Active</span></td>
+                </tr>
+                <tr>
+                  <td><strong>STF-104</strong></td>
+                  <td>Tigist B.</td>
+                  <td>Haute Couture Tailor</td>
+                  <td>5 Cutting Tasks</td>
+                  <td><span class="status-badge badge-cutting">On Duty</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    };
+
+    /* 7. SETTINGS TAB VIEW */
+    window.renderSettingsView = function(container) {
+      container.innerHTML = `
+        <div style="padding: 2.5rem; overflow-y: auto; flex: 1; background: #EAEFE9;">
+          <div style="margin-bottom: 2rem;">
+            <h1 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: #1F2D26;">
+              Atelier Master Settings
+            </h1>
+            <p style="font-size: 0.72rem; color: #55685F; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 0.5rem;">
+              — BOUTIQUE CONFIGURATION & CURRENCY PREFERENCES
+            </p>
+          </div>
+
+          <div style="background: #F3F7F2; border: 1px solid var(--obsidian-border); border-radius: 16px; padding: 2rem; max-width: 600px;">
+            <form onsubmit="alert('Settings saved successfully!'); return false;">
+              <div class="form-group">
+                <label class="form-label">Atelier House Name</label>
+                <input type="text" class="form-input" value="Magnet Tibeb Shop - Addis Ababa" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Primary Currency</label>
+                <input type="text" class="form-input" value="ETB (Ethiopian Birr)" readonly>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Bespoke Tailoring Standard Lead Time</label>
+                <input type="text" class="form-input" value="5 to 7 Days" required>
+              </div>
+
+              <button type="submit" class="cta-btn-gold" style="width: 100%; justify-content: center; margin-top: 1rem;">
+                Save Master Settings
+              </button>
+            </form>
+          </div>
+        </div>
+      `;
+    };
+
+    window.renderLocations = function() {
+      if (!window.MtLocations) return;
+      var grid = document.getElementById('locationsGrid');
+      var footer = document.getElementById('footerLocations');
+      if (grid) {
+        grid.innerHTML = window.MtLocations.locations.map(function(loc) {
+          return '<article class="location-card">' +
+            '<img src="' + loc.image + '" alt="' + loc.name + '">' +
+            '<div class="location-card-body">' +
+            '<div class="loc-city">' + loc.city + '</div>' +
+            '<h3>' + loc.name + '</h3>' +
+            '<p>' + loc.address + '</p>' +
+            '<div class="loc-meta">' + loc.phone + ' · ' + loc.hours + '</div>' +
+            '</div></article>';
+        }).join('');
+      }
+      if (footer) {
+        footer.innerHTML = window.MtLocations.locations.map(function(loc) {
+          return '<div style="color:#D6C5BC;font-size:0.85rem;line-height:1.6;">' +
+            '<strong style="color:#F3F7F2;display:block;margin-bottom:0.2rem;">' + loc.shortName + '</strong>' +
+            loc.address + '<br>' + loc.phone +
+            '</div>';
+        }).join('');
+      }
+      var orderLoc = document.getElementById('coLocationSelect');
+      if (orderLoc) {
+        orderLoc.innerHTML = window.MtLocations.locations.map(function(loc) {
+          return '<option value="' + loc.id + '">' + loc.name + '</option>';
+        }).join('');
+      }
+    };
+
+    window.setupProductOrderButtons = function() {
+      var grid = document.getElementById('productsGrid');
+      if (!grid || grid.dataset.orderBound) return;
+      grid.dataset.orderBound = '1';
+      grid.addEventListener('click', function(e) {
+        var btn = e.target.closest('.product-order-btn');
+        if (!btn) return;
+        e.preventDefault();
+        window.openReadyMadeOrderModal(Number(btn.getAttribute('data-product-id')));
+      });
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      window.renderProducts();
+      window.setupProductOrderButtons();
+      window.renderLocations();
+      window.setupCarousel();
+      window.setupScrollEffects();
+
+      var signInBtn = document.getElementById('signInBtn');
+      if (signInBtn) {
+        signInBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          window.openAuthModal(e);
+        });
+      }
+
+      if (window.location.search.indexOf('signin=1') !== -1) {
+        window.openAuthModal();
+      }
+    });
+  </script>
+</head>
+<body>
+
+  <!-- Subtle Geometric Motif Overlay -->
+  <div class="ethiopian-pattern-overlay"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-container">
+      
+      <!-- MAGNET Design logo -->
+      <a href="javascript:void(0)" class="brand-logo-left">
+        <img src="images/magnet-design-logo.png?v=2" alt="MAGNET Design" class="brand-logo-img">
+      </a>
+
+      <!-- Center Navigation Items -->
+      <ul class="nav-links-center">
+        <li><a href="#about-shop" class="nav-link-item" data-i18n="navAboutUs">ABOUT US</a></li>
+        <li><a href="#our-locations" class="nav-link-item">LOCATIONS</a></li>
+        <li><a href="javascript:void(0)" class="nav-link-item" onclick="openCustomDesignModal(); return false;">CUSTOM DESIGN</a></li>
+        <li><a href="#about" class="nav-link-item" data-i18n="navContactUs">CONTACT US</a></li>
+        <li><a href="#collection" class="nav-link-item" data-i18n="navShowroom">SHOWROOM</a></li>
+      </ul>
+
+      <!-- Far Right Action Items -->
+      <div class="header-actions-right">
+        <!-- Language Switcher Pill -->
+        <button type="button" class="pill-btn-outline" id="langToggleBtn" title="Switch Language">
+          <span class="material-symbols-outlined" style="font-size:16px;">translate</span>
+          <span class="lang-code">EN</span>
+        </button>
+
+        <!-- Track Order Pill Button -->
+        <button type="button" class="pill-btn-outline" onclick="openTrackModal()" title="Track Order">
+          <span class="material-symbols-outlined" style="font-size:16px;">local_shipping</span>
+          <span data-i18n="btnTrackOrderPill">TRACK ORDER</span>
+        </button>
+
+        <!-- Sign In Button -->
+        <button type="button" class="sign-in-btn-nav" id="signInBtn" onclick="openAuthModal(event)" data-i18n="btnSignIn">
+          <span class="material-symbols-outlined" style="font-size:16px;">lock</span>
+          <span>SIGN IN</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero — two images only -->
+    <section class="hero-section" id="hero">
+      <div class="hero-split-visual">
+        <div class="hero-split-pane hero-split-pane--heritage">
+          <img src="images/hero-heritage-reimagined.png" alt="Magnet Design heritage couture display">
+        </div>
+        <div class="hero-split-pane hero-split-pane--sign">
+          <img class="hero-sign-bg" src="images/hero-magnificence-collection.png" alt="">
+          <div class="hero-sign-copy">
+            <div class="hero-sign-title">MAGNET DESIGN</div>
+            <div class="hero-sign-subtitle">The Magnificence Collection</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Showcase -->
+    <section class="collection-section" id="collection">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag" data-i18n="sectionCollectionTag">Handcrafted Elegance</span>
+          <h2 class="section-title" data-i18n="sectionCollectionTitle">The Royal Collection</h2>
+          <p class="section-subtitle" data-i18n="sectionCollectionSub">
+            Selected by master artisans in Addis Ababa, woven with threads of gold.
+          </p>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="filter-pills">
+          <button type="button" class="filter-btn active" onclick="filterProducts('all', this)" data-i18n="filterAll">All Pieces</button>
+          <button type="button" class="filter-btn" onclick="filterProducts('women', this)" data-i18n="filterWomen">Women's Royal</button>
+          <button type="button" class="filter-btn" onclick="filterProducts('men', this)" data-i18n="filterMen">Men's Heritage</button>
+          <button type="button" class="filter-btn" onclick="filterProducts('kids', this)" data-i18n="filterKids">Heirloom Kids</button>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Dynamic JS Injection -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Magnet Tibeb Shop Overview -->
+    <section class="craft-section" id="about-shop">
+      <div class="container craft-grid">
+        
+        <!-- Left Atelier Image Frame -->
+        <div class="craft-image-container">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhwNLdZFNWORkWKRrIMhvygHTIi4VtcxfBJRcu9rVJ446AKyMGq4tbSxcIK41xfJgqLxorlmYfWurB2TbYMeih4uOKnURy5es9xM-GMi8KGQISix-4ICsNU8avw-Vldc-TQVPcLCBKCca76hoXFEXsnZaVC3yza3BdqIw4Z3ApiaXSxkxxTRH3oIMtxlECDXdGg8M9JOr5ScT_c2w7pHFNVnvW2pf25n2vywfD55cRrxDZPcxCGa44Dg" alt="Magnet Tibeb Luxury Shop Atelier" class="craft-image">
+          
+          <div class="atelier-badge-overlay">
+            <div style="font-size:0.7rem; font-weight:800; letter-spacing:0.2em; color: #D9A045; text-transform:uppercase;">
+              ADDIS ABABA ATELIER
+            </div>
+            <div style="font-family: var(--font-display); font-size:1.1rem; font-weight:700; color: #EDE8E2; margin-top:0.2rem;">
+              Magnet Tibeb Flagship Boutique
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Text Content -->
+        <div>
+          <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+            <span class="section-tag" data-i18n="sectionCraftTag">About Our House</span>
+            <h2 class="section-title" style="line-height:1.2;" data-i18n="sectionCraftTitle">The Magnet Tibeb Shop Story</h2>
+            <p style="font-family: var(--font-editorial); font-size: 1.25rem; color: var(--text-muted); margin-top:1rem; line-height:1.7;">
+              Magnet Tibeb Shop bridges centuries of traditional Ethiopian hand-loomed artistry with modern haute-couture tailoring — from our flagship atelier in Addis Ababa to our boutique in Mekelle.
+            </p>
+            <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1.2rem; line-height: 1.7;">
+              Every garment is hand-spun from high-altitude Ethiopian organic cotton, intricately woven with gold leaf and pure silk threads, and custom-tailored to perfection for clients worldwide.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Our Locations -->
+    <section class="locations-section" id="our-locations">
+      <div class="container">
+        <div class="section-header" style="text-align:center; margin-bottom:0;">
+          <span class="section-tag">Visit Us</span>
+          <h2 class="section-title">Our Boutiques</h2>
+          <p style="font-family:var(--font-editorial); font-size:1.1rem; color:var(--text-muted); max-width:36rem; margin:1rem auto 0; line-height:1.7;">
+            Two ateliers across Ethiopia — same royal craftsmanship, tailored to your region.
+          </p>
+        </div>
+        <div class="locations-grid" id="locationsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="about">
+    <div class="container">
+      
+      <div class="footer-grid">
+        <!-- Brand Description -->
+        <div>
+          <a href="javascript:void(0)" class="brand-logo-left" style="margin-bottom: 1rem;">
+            <img src="images/magnet-design-logo.png?v=2" alt="MAGNET Design" class="brand-logo-img" style="height:48px;">
+          </a>
+          <p class="footer-brand-desc" data-i18n="footerBrandDesc">
+            Magnifying artisanal Ethiopian heritage on the international fashion runway. Hand-spun, hand-woven, handcrafted.
+          </p>
+        </div>
+
+        <!-- Links Column 1 -->
+        <div>
+          <h4 class="footer-title">House Collections</h4>
+          <ul class="footer-links">
+            <li><a href="#collection" class="footer-link">Royal Kemis</a></li>
+            <li><a href="#collection" class="footer-link">Gabi & Netela</a></li>
+            <li><a href="#collection" class="footer-link">Men's Heritage</a></li>
+            <li><a href="#collection" class="footer-link">Heirloom Kids</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Column 2 -->
+        <div>
+          <h4 class="footer-title">Magnet Tibeb Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#about-shop" class="footer-link">Atelier History</a></li>
+            <li><a href="#about-shop" class="footer-link">Master Shemane Weavers</a></li>
+            <li><a href="#about-shop" class="footer-link">Custom Tailoring</a></li>
+            <li><a href="javascript:void(0)" onclick="openTrackModal(); return false;" class="footer-link">Order Status</a></li>
+          </ul>
+        </div>
+
+        <!-- Locations -->
+        <div>
+          <h4 class="footer-title">Our Locations</h4>
+          <div id="footerLocations" style="display:grid; gap:1rem;"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 MAGNET Design. ALL RIGHTS RESERVED.</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="javascript:void(0)" class="footer-link">Privacy Policy</a>
+          <a href="javascript:void(0)" class="footer-link">Terms of Service</a>
+          <a href="javascript:void(0)" class="footer-link">Heritage Charter</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Dabre-style staff sign-in screen -->
+  <div class="auth-screen" id="authDialog" role="dialog" aria-modal="true" aria-labelledby="authFormTitle">
+    <aside class="auth-panel-left" aria-hidden="true">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhwNLdZFNWORkWKRrIMhvygHTIi4VtcxfBJRcu9rVJ446AKyMGq4tbSxcIK41xfJgqLxorlmYfWurB2TbYMeih4uOKnURy5es9xM-GMi8KGQISix-4ICsNU8avw-Vldc-TQVPcLCBKCca76hoXFEXsnZaVC3yza3BdqIw4Z3ApiaXSxkxxTRH3oIMtxlECDXdGg8M9JOr5ScT_c2w7pHFNVnvW2pf25n2vywfD55cRrxDZPcxCGa44Dg" alt="Magnet Tibeb atelier">
+      <div class="auth-panel-left-inner">
+        <a href="index.html" class="auth-panel-brand" onclick="closeAuthModal()">MAGNET Design</a>
+        <div>
+          <p class="auth-panel-eyebrow">Internal portal</p>
+          <h1 class="auth-panel-title">Crafted heritage, signed in with care.</h1>
+          <p class="auth-panel-copy">Access orders, fittings, and atelier tools for Magnet Tibeb staff.</p>
+        </div>
+        <p class="auth-panel-foot">Artisanal Ethiopian heritage</p>
+      </div>
+    </aside>
+
+    <main class="auth-panel-right">
+      <button type="button" class="auth-close-top" aria-label="Close" onclick="closeAuthModal()">
+        <span class="material-symbols-outlined" style="font-size:20px;">close</span>
+      </button>
+
+      <div class="auth-form-wrap">
+        <div class="auth-mobile-brand">
+          <a href="index.html" class="auth-panel-brand" onclick="closeAuthModal()">MAGNET Design</a>
+          <p class="auth-panel-eyebrow" style="color:var(--text-muted);margin-top:0.35rem;">Internal portal</p>
+        </div>
+
+        <p class="auth-welcome">Welcome back</p>
+        <h2 class="auth-form-title" id="authFormTitle">Sign in</h2>
+        <p class="auth-form-sub">Enter your staff credentials to continue.</p>
+
+        <div class="auth-divider"><span></span></div>
+
+        <div id="authError" class="auth-error"></div>
+
+        <form onsubmit="handleAuthSubmit(event)">
+          <div style="margin-bottom:1.25rem;">
+            <label class="auth-field-label" for="authUsername">Email</label>
+            <input type="text" class="auth-field-input" id="authUsername" name="email" required autocomplete="username" placeholder="you@magnettibeb.com">
+          </div>
+
+          <div style="margin-bottom:0.25rem;">
+            <div class="auth-field-row">
+              <label class="auth-field-label" for="authPassword" style="margin:0;">Password</label>
+              <a href="javascript:void(0)" class="auth-forgot">Forgot password?</a>
+            </div>
+            <input type="password" class="auth-field-input" id="authPassword" name="password" required autocomplete="current-password" placeholder="••••••••">
+          </div>
+
+          <label class="auth-remember">
+            <input type="checkbox" name="remember" value="1">
+            Remember me
+          </label>
+
+          <button type="submit" class="auth-submit-btn">Sign in</button>
+        </form>
+
+        <button type="button" class="auth-back-link" onclick="closeAuthModal()">
+          <span class="material-symbols-outlined" style="font-size:16px;">west</span>
+          Return to public site
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <!-- EXACT REPLICATED DABRE WALK-IN FITTING FORM MODAL (WITH ALL 13 FEMALE MEASUREMENTS) -->
+  <div class="custom-modal-overlay" id="createWalkInModal">
+    <div class="dialog-content" style="max-width: 840px; max-height: 94vh; overflow-y: auto; padding: 2rem;">
+      
+      <!-- Back Link & Title Header -->
+      <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.2rem; border-bottom: 1px solid var(--obsidian-border-subtle); padding-bottom: 0.8rem;">
+        <div>
+          <a href="javascript:void(0)" onclick="closeWalkInModal()" style="display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.75rem; color: #55685F; text-decoration: none; font-weight: 700; margin-bottom: 0.2rem;">
+            <span class="material-symbols-outlined" style="font-size:16px;">arrow_back</span>
+            Back to Orders
+          </a>
+          <h2 style="font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: #1F2D26;">Walk-In Fitting</h2>
+        </div>
+        <button type="button" class="dialog-close-btn" onclick="closeWalkInModal()">&times;</button>
+      </div>
+
+      <form onsubmit="handleWalkInSubmit(event)">
+        
+        <!-- SECTION 1: Select Collection (Source Switcher: Existing Collection vs Custom Design) -->
+        <div style="background: #EAEFE9; border: 1px solid var(--obsidian-border-subtle); border-radius: 12px; padding: 1.2rem; margin-bottom: 1rem;">
+          <div style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.18em; color: #55685F; text-transform: uppercase; margin-bottom: 0.8rem;">
+            SELECT COLLECTION
+          </div>
+
+          <div style="display: flex; gap: 0.6rem; max-width: 320px; margin-bottom: 1rem;">
+            <button type="button" class="pill-btn-outline" id="btnSourceCollection" style="flex: 1; justify-content: center; background: rgba(59,107,86,0.12); border-color: #3B6B56; color: #3B6B56;" onclick="switchWalkInSource('collection')">
+              Existing Collection
+            </button>
+            <button type="button" class="pill-btn-outline" id="btnSourceDesign" style="flex: 1; justify-content: center;" onclick="switchWalkInSource('design')">
+              Custom Design
+            </button>
+          </div>
+
+          <!-- Existing Collection Selector Grid -->
+          <div id="walkInCollectionContainer">
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; max-height: 180px; overflow-y: auto;">
+              
+              <div class="dabre-collection-grid-item selected" id="colCard-1" onclick="selectWalkInCollection(1, 'Imperial Menesegene Kemis', 18500)">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-PyaAmnOAnH9vtnDmjDWupowURb9496MeyTy6H-IUNJz4ClxWHczuFuEbuBptghgqmuIlg1FtTxK0jpA8HwSBDMfCF5N5gE8OCIMbD2FzxISEX48W341tlnew3o9Q1R2smZKOeQhmc7-HGE4X5tgacUenybeAo9BO69xRbbAUs-YztkN7t5AZsNzTPBgPhesCo9Ppu0zq6pea-Cv-_lRXrXL8kKQC4uWYsaAj-APRlMINd7gH8shAkw" style="width: 100%; aspect-ratio: 1; object-fit: cover;">
+                <div style="padding: 0.4rem; font-size: 0.7rem; font-weight: 700; color: #1F2D26; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                  Imperial Menesegene Kemis
+                </div>
+              </div>
+
+              <div class="dabre-collection-grid-item" id="colCard-2" onclick="selectWalkInCollection(2, 'Heavy Traditional Gabi', 11500)">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9KxJQKC3rVBp4cPNUR-yT0Wd67DKXbecn7SCQbs3Fyecouoa7pROeR38ZaKho1VyXVsaq892_fRmpO3OvEsPN6psdOv-Lbg1SV-TDqX_6ApC99xH5nu1fdFB9_Po5E2AHJxqv_YibcjT29mdtyv_QJ31FtVFiZD8zPxXcRu0qL9K9cW_FD8zj9NXYECK93EUkcw7l3YRgrj4vqffEd1qb80DsONPkucSw-RuB05YNfn1JsoC1E06LoQ" style="width: 100%; aspect-ratio: 1; object-fit: cover;">
+                <div style="padding: 0.4rem; font-size: 0.7rem; font-weight: 700; color: #1F2D26; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                  Heavy Traditional Gabi
+                </div>
+              </div>
+
+              <div class="dabre-collection-grid-item" id="colCard-3" onclick="selectWalkInCollection(3, 'Royal Gold Leaf Netela', 6800)">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD34UA0XtpoMmaPIUDsApe9Ns2e5m__mw1QvzCHchtvS91542kupYm6sHc8MK0TE1LdL8D9FRp5ZWKJPfwFTZZIIp37QIsNKm_SUCTz3YVnTl4awSnykX9JFhrfQliD1zGvHozXpFwai82By7a3FihW0BvGZJhyxa83Rt6tU2E0Q9KZ1XxNUr0JpvwO9LKZGxZ8Jsbj_iuK73RNJZ5KFt7aeLmkbFoUYNk0zb68LWZYFY2Q4CqrDFmqOQ" style="width: 100%; aspect-ratio: 1; object-fit: cover;">
+                <div style="padding: 0.4rem; font-size: 0.7rem; font-weight: 700; color: #1F2D26; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                  Royal Gold Leaf Netela
+                </div>
+              </div>
+
+              <div class="dabre-collection-grid-item" id="colCard-4" onclick="selectWalkInCollection(4, 'Children\'s Heirloom Habesha Set', 8200)">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhwNLdZFNWORkWKRrIMhvygHTIi4VtcxfBJRcu9rVJ446AKyMGq4tbSxcIK41xfJgqLxorlmYfWurB2TbYMeih4uOKnURy5es9xM-GMi8KGQISix-4ICsNU8avw-Vldc-TQVPcLCBKCca76hoXFEXsnZaVC3yza3BdqIw4Z3ApiaXSxkxxTRH3oIMtxlECDXdGg8M9JOr5ScT_c2w7pHFNVnvW2pf25n2vywfD55cRrxDZPcxCGa44Dg" style="width: 100%; aspect-ratio: 1; object-fit: cover;">
+                <div style="padding: 0.4rem; font-size: 0.7rem; font-weight: 700; color: #1F2D26; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                  Children's Heirloom Set
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Custom Design File Upload Container -->
+          <div id="walkInDesignContainer" style="display: none;">
+            <div style="border: 2px dashed var(--obsidian-border); border-radius: 10px; padding: 1.5rem; text-align: center; background: #FFFFFF;">
+              <span class="material-symbols-outlined" style="font-size:32px; color:#3B6B56;">cloud_upload</span>
+              <div style="font-size: 0.78rem; font-weight: 700; color: #1F2D26; margin-top: 0.3rem;">Choose Design Images</div>
+              <div style="font-size: 0.7rem; color: #55685F;">Drag & drop sketches, photos, or pattern inspiration files</div>
+              <input type="file" accept="image/*" multiple style="margin-top: 0.8rem; font-size: 0.75rem;">
+            </div>
+          </div>
+
+        </div>
+
+        <!-- SECTION 2: Customer Profile & Pricing (2-Column Layout) -->
+        <div style="display: grid; grid-template-columns: 7fr 5fr; gap: 1rem; margin-bottom: 1rem;">
+          
+          <!-- Left: Customer Info -->
+          <div style="background: #EAEFE9; border: 1px solid var(--obsidian-border-subtle); border-radius: 12px; padding: 1.2rem;">
+            <div style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.18em; color: #55685F; text-transform: uppercase; margin-bottom: 0.8rem;">
+              CUSTOMER
+            </div>
+
+            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+              <div style="flex: 1; min-width: 140px;">
+                <label class="form-label">Customer Name <span style="color:#C62828;">*</span></label>
+                <input type="text" class="form-input" id="walkInName" placeholder="Full Name" required>
+              </div>
+
+              <div style="width: 130px;">
+                <label class="form-label">Customer Phone <span style="color:#C62828;">*</span></label>
+                <input type="tel" class="form-input" id="walkInPhone" placeholder="Phone" required style="font-family: monospace;">
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+              <div style="flex: 1;">
+                <label class="form-label">Customer Gender <span style="color:#C62828;">*</span></label>
+                <div style="display: flex; gap: 0.4rem;">
+                  <button type="button" class="pill-btn-outline" id="btnGenderFemale" style="flex: 1; justify-content: center; background: rgba(59,107,86,0.12); border-color: #3B6B56; color: #3B6B56; padding: 0.35rem 0.6rem; font-size: 0.7rem;" onclick="setWalkInGender('female')">
+                    Female
+                  </button>
+                  <button type="button" class="pill-btn-outline" id="btnGenderMale" style="flex: 1; justify-content: center; padding: 0.35rem 0.6rem; font-size: 0.7rem;" onclick="setWalkInGender('male')">
+                    Male
+                  </button>
+                </div>
+              </div>
+
+              <div style="flex: 1;">
+                <label class="form-label">Scheduled Date & Time <span style="color:#C62828;">*</span></label>
+                <input type="datetime-local" class="form-input" id="walkInSchedule" required style="font-size: 0.75rem;">
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Pricing -->
+          <div style="background: #EAEFE9; border: 1px solid var(--obsidian-border-subtle); border-radius: 12px; padding: 1.2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem;">
+              <div style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.18em; color: #55685F; text-transform: uppercase;">
+                PRICING
+              </div>
+              <div style="font-size: 0.7rem; color: #55685F;">
+                Remaining: <strong style="color: #3B6B56;" id="walkInRemainingDisplay">9,250 ETB</strong>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 0.8rem;">
+              <div style="flex: 1;">
+                <label class="form-label">Price (ETB)</label>
+                <input type="number" class="form-input" id="walkInPrice" value="18500" min="0" oninput="window.calcWalkInRemaining()" style="font-family: monospace;">
+              </div>
+
+              <div style="flex: 1;">
+                <label class="form-label">Down Payment (ETB)</label>
+                <input type="number" class="form-input" id="walkInDeposit" value="9250" min="0" oninput="window.calcWalkInRemaining()" style="font-family: monospace;">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- SECTION 3: Staff Assignments -->
+        <div style="background: #EAEFE9; border: 1px solid var(--obsidian-border-subtle); border-radius: 12px; padding: 1.2rem; margin-bottom: 1rem;">
+          <div style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.18em; color: #55685F; text-transform: uppercase; margin-bottom: 0.8rem;">
+            STAFF
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem;">
+            <div>
+              <label class="form-label">Assign Tailor</label>
+              <select class="form-select" id="walkInTailor">
+                <option value="">—</option>
+                <option value="Tigist B." selected>Tigist B.</option>
+                <option value="Almaz K.">Almaz K.</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="form-label">Assign Embroider</label>
+              <select class="form-select" id="walkInEmbroiderer">
+                <option value="">—</option>
+                <option value="Solomon T." selected>Solomon T.</option>
+                <option value="Dawit M.">Dawit M.</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="form-label">Assign Fert</label>
+              <select class="form-select" id="walkInFert">
+                <option value="">—</option>
+                <option value="Master Kassahun" selected>Master Kassahun</option>
+                <option value="Master Haile">Master Haile</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 4: FULL DABRE MEASUREMENTS INPUT GRID (13 FEMALE MEASUREMENTS) -->
+        <div style="background: #EAEFE9; border: 1px solid var(--obsidian-border-subtle); border-radius: 12px; padding: 1.2rem; margin-bottom: 1rem;">
+          <div style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.18em; color: #55685F; text-transform: uppercase; margin-bottom: 0.8rem;">
+            MEASUREMENTS
+          </div>
+
+          <!-- Female Input Grid: ALL 13 DABRE MEASUREMENTS -->
+          <div id="femaleMeasurementsGrid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem 0.6rem;">
+            
+            <div>
+              <label class="form-label">Shoulder to Bust Tip</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_s_bust" value="28" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Shoulder to Under Bust</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_s_underbust" value="35" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Shoulder to Waist</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_s_waist" value="42" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Waist to Feet</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_w_feet" value="105" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Over Bust</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_overbust" value="90" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Full Bust</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_fullbust" value="94" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Under Bust</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_underbust" value="78" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Waist</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_waist" value="76" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Shoulder Width</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_shoulder" value="40" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Sleeve Length</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_sleeve" value="60" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Wrist</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_wrist" value="16" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Upper Wrist / Biceps</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_upperwrist" value="28" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="form-label">Ambar Length</label>
+              <div class="meas-input-box">
+                <input type="number" class="form-input" id="m_ambar" value="145" style="margin-bottom:0;" placeholder="0">
+                <span class="meas-unit-tag">cm</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Male Input Grid: CATEGORIZED (T-Shirt / Top & Trouser / Pants) -->
+          <div id="maleMeasurementsGrid" style="display: none;">
+            
+            <div style="margin-bottom: 0.8rem;">
+              <div style="font-size: 0.65rem; font-weight: 800; color: #55685F; text-transform: uppercase; margin-bottom: 0.4rem;">
+                T-SHIRT / TOP CATEGORY
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.6rem;">
+                <div>
+                  <label class="form-label">Shirt Length</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_shirt_len" value="78" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Chest</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_mchest" value="104" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Waist</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_mwaist" value="88" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Shoulder Width</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_mshoulder" value="46" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Sleeve Length</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_msleeve" value="65" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div style="font-size: 0.65rem; font-weight: 800; color: #55685F; text-transform: uppercase; margin-bottom: 0.4rem;">
+                TROUSER / PANTS CATEGORY
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.6rem;">
+                <div>
+                  <label class="form-label">Trouser Length</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_tr_len" value="102" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Waist</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_tr_waist" value="88" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Hip</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_tr_hip" value="100" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Thigh</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_tr_thigh" value="60" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+                <div>
+                  <label class="form-label">Ankle / Leg</label>
+                  <div class="meas-input-box">
+                    <input type="number" class="form-input" id="m_tr_leg" value="40" style="margin-bottom:0;">
+                    <span class="meas-unit-tag">cm</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- SECTION 5: Description & Notes -->
+        <div style="background: #EAEFE9; border: 1px solid var(--obsidian-border-subtle); border-radius: 12px; padding: 1.2rem; margin-bottom: 1.5rem;">
+          <div style="font-size: 0.65rem; font-weight: 800; letter-spacing: 0.18em; color: #55685F; text-transform: uppercase; margin-bottom: 0.6rem;">
+            DESCRIPTION & NOTES
+          </div>
+          <textarea rows="2" class="form-textarea" id="walkInNotes" placeholder="Fabric, pattern, or staff notes…" style="margin-bottom:0;"></textarea>
+        </div>
+
+        <!-- Form Actions Footer -->
+        <div style="display: flex; gap: 0.8rem; justify-content: flex-end;">
+          <button type="button" class="btn-secondary-outline" style="padding: 0.6rem 1.4rem; font-size: 0.75rem;" onclick="closeWalkInModal()">
+            Cancel
+          </button>
+          <button type="submit" class="cta-btn-gold" style="padding: 0.6rem 1.8rem; font-size: 0.75rem;">
+            Create
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- Detailed Order Inspector Modal -->
+  <div class="custom-modal-overlay" id="orderDetailModal">
+    <div class="dialog-content" style="max-width: 620px;">
+      <button type="button" class="dialog-close-btn" onclick="document.getElementById('orderDetailModal').classList.remove('active')">&times;</button>
+      <div id="orderDetailContent"></div>
+    </div>
+  </div>
+
+  <!-- Order Tracking Modal Overlay -->
+  <div class="custom-modal-overlay" id="trackDialog">
+    <div class="dialog-content">
+      <button type="button" class="dialog-close-btn" aria-label="Close dialog" onclick="closeTrackModal()">&times;</button>
+      
+      <div class="dialog-header">
+        <h3 class="dialog-title" data-i18n="trackTitle">Track Your Royal Order</h3>
+        <p style="color: var(--text-muted); font-size: 0.85rem;" data-i18n="trackDesc">
+          Enter your unique Order ID (e.g. MAG-00260 or MAG-00272) to inspect real-time status.
+        </p>
+      </div>
+
+      <form onsubmit="handleTrackSearch(event)">
+        <div class="form-group">
+          <label class="form-label" data-i18n="trackPlaceholder">Order ID (MAG-XXXXX)</label>
+          <input type="text" class="form-input" id="trackInput" placeholder="e.g. MAG-00260" required>
+        </div>
+
+        <button type="submit" class="cta-btn-gold" style="width: 100%; justify-content: center;" data-i18n="btnSearchTrack">
+          Locate Order
+        </button>
+      </form>
+
+      <div id="trackResultBox"></div>
+    </div>
+  </div>
+
+  <!-- Ready-Made Collection Order Modal (dabre collections/show style) -->
+  <div class="custom-modal-overlay" id="readyMadeDialog">
+    <div class="dialog-content rm-dialog">
+      <button type="button" class="dialog-close-btn" aria-label="Close dialog" onclick="closeReadyMadeOrderModal()">&times;</button>
+
+      <div id="rmFormContainer">
+        <div class="dialog-header" style="margin-bottom:1rem;">
+          <span style="font-size:0.65rem;font-weight:800;letter-spacing:0.18em;color:var(--text-muted);text-transform:uppercase;">Heritage Collection</span>
+          <h3 class="dialog-title" style="margin-top:0.25rem;">Secure Your Order</h3>
+        </div>
+
+        <div class="rm-product-header">
+          <img id="rmProductThumb" class="rm-product-thumb" src="" alt="">
+          <div>
+            <h4 id="rmProductName" style="font-family:var(--font-display);font-size:1.15rem;font-weight:700;color:#EDE8E2;margin:0 0 0.25rem;"></h4>
+            <div id="rmUnitPrice" style="font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:#D9A045;"></div>
+          </div>
+        </div>
+
+        <form id="readyMadeForm" onsubmit="handleReadyMadeSubmit(event)">
+          <div class="rm-qty-row">
+            <span class="rm-qty-label">Quantity</span>
+            <div class="rm-qty-control">
+              <button type="button" class="rm-qty-btn" onclick="adjustReadyMadeQty(-1)" aria-label="Decrease quantity">
+                <span class="material-symbols-outlined" style="font-size:18px;">remove</span>
+              </button>
+              <div class="rm-qty-value" id="rmQtyValue">1</div>
+              <button type="button" class="rm-qty-btn" onclick="adjustReadyMadeQty(1)" aria-label="Increase quantity">
+                <span class="material-symbols-outlined" style="font-size:18px;">add</span>
+              </button>
+            </div>
+            <span class="rm-total" id="rmTotalLabel">0 ETB</span>
+          </div>
+
+          <div class="co-section" style="margin-top:0;">
+            <h4 class="co-section-title">Secure Your Order</h4>
+            <div class="rm-secure-box">
+              Your order will be officially approved once payment is verified. Please complete the bank transfer and upload a screenshot of your transaction below.
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:1rem;">
+              <div class="form-group" style="margin:0;">
+                <label class="form-label">Your Name *</label>
+                <input type="text" class="form-input" id="rmCustomerName" required placeholder="e.g. Abebe Bikila">
+              </div>
+              <div class="form-group" style="margin:0;">
+                <label class="form-label">Phone Number *</label>
+                <input type="tel" class="form-input" id="rmCustomerPhone" required placeholder="+251 9...">
+              </div>
+            </div>
+
+            <div style="margin-bottom:0.75rem;">
+              <span class="form-label" style="display:block;margin-bottom:0.5rem;">Bank / Payment Transfer Details</span>
+              <div id="rmBankDetails"></div>
+            </div>
+
+            <div>
+              <label class="form-label">Upload Payment Screenshot *</label>
+              <label class="rm-upload-zone" for="rmReceiptInput">
+                <span class="material-symbols-outlined" style="font-size:2.5rem;color:#D9A045;">cloud_upload</span>
+                <div style="font-size:0.72rem;font-weight:700;margin-top:0.5rem;color:var(--text-muted);">Drag & drop or Select File</div>
+                <div id="rmReceiptFileName" style="font-size:0.75rem;font-weight:700;color:#D9A045;margin-top:0.35rem;"></div>
+              </label>
+              <input type="file" id="rmReceiptInput" accept="image/*" hidden onchange="handleReadyMadeReceiptChange(event)">
+            </div>
+          </div>
+
+          <button type="submit" class="cta-btn-gold" style="width:100%;justify-content:center;margin-top:0.5rem;">
+            Submit Order for Approval
+          </button>
+        </form>
+      </div>
+
+      <div id="rmSuccessContainer" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- Custom Design Inquiry Modal (dabre custom-order style) -->
+  <div class="custom-modal-overlay" id="customDesignDialog">
+    <div class="dialog-content co-dialog">
+      <button type="button" class="dialog-close-btn" aria-label="Close dialog" onclick="closeCustomDesignModal()">&times;</button>
+
+      <div id="orderFormContainer">
+        <div class="dialog-header" style="margin-bottom:1rem;">
+          <span style="font-size:0.65rem;font-weight:800;letter-spacing:0.18em;color:var(--text-muted);text-transform:uppercase;">Magnet Tibeb</span>
+          <h3 class="dialog-title" style="margin-top:0.25rem;">Custom Design Inquiry</h3>
+          <p style="color:var(--text-muted);font-size:0.85rem;line-height:1.6;margin-top:0.35rem;">
+            Share your design and measurements. We will review and send a quote — no payment required yet.
+          </p>
+          <div id="coPieceBanner" class="co-piece-banner" style="display:none;"></div>
+          <input type="hidden" id="coCollectionPiece" value="">
+        </div>
+
+        <form id="customOrderForm" onsubmit="handleOrderSubmit(event)">
+          <div class="co-section">
+            <h4 class="co-section-title">Your details</h4>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;">
+              <div class="form-group" style="grid-column:1/-1;margin:0;">
+                <label class="form-label">Full name *</label>
+                <input type="text" class="form-input" id="coName" required placeholder="Full name">
+              </div>
+              <div class="form-group" style="margin:0;">
+                <label class="form-label">Phone / WhatsApp *</label>
+                <input type="tel" class="form-input" id="coPhone" required placeholder="+1 … / +251 …">
+              </div>
+              <div class="form-group" style="margin:0;">
+                <label class="form-label">Country</label>
+                <input type="text" class="form-input" id="coCountry" placeholder="e.g. United States">
+              </div>
+              <div class="form-group" style="grid-column:1/-1;margin:0;">
+                <label class="form-label" for="coGenderSelect">Gender *</label>
+                <select class="form-select" id="coGenderSelect" required onchange="setCustomOrderGender(this.value)">
+                  <option value="">— Gender —</option>
+                  <option value="female">Female</option>
+                  <option value="male">Male</option>
+                </select>
+              </div>
+              <div class="form-group" style="grid-column:1/-1;margin:0;">
+                <label class="form-label">Preferred boutique *</label>
+                <select class="form-select" id="coLocationSelect" required></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="co-section">
+            <h4 class="co-section-title">Body measurements (cm)</h4>
+            <p class="co-section-hint">Use the guide below, then enter each measurement in centimetres.</p>
+            <div id="coMeasureGuide" class="co-measure-guide" style="display:none;">
+              <img src="https://images.unsplash.com/photo-1583391733981-5a974d6f2c2e?auto=format&fit=crop&w=900&q=80" alt="Body measurement guide">
+            </div>
+            <p id="coMeasureHint" style="font-size:0.85rem;color:var(--text-muted);">Please select a gender above.</p>
+            <div class="co-measure-grid" id="coMeasureGrid"></div>
+          </div>
+
+          <div class="co-section">
+            <h4 class="co-section-title">Design description</h4>
+            <textarea class="form-input" id="coNotes" rows="4" required placeholder="Describe the garment, fabric preferences, occasion, and any special details…" style="resize:vertical;min-height:100px;"></textarea>
+          </div>
+
+          <div class="co-section">
+            <h4 class="co-section-title">Design images</h4>
+            <p class="co-section-hint">Upload sketches or reference photos (JPEG, PNG, WebP, HEIC; max 8 MB — UI mock).</p>
+            <label class="co-upload-zone" for="coDesignInput">
+              <span class="material-symbols-outlined" style="font-size:2.5rem;color:#D9A045;">cloud_upload</span>
+              <div style="font-size:0.75rem;font-weight:700;margin-top:0.5rem;color:var(--text-muted);">Select images</div>
+            </label>
+            <input type="file" id="coDesignInput" accept="image/*" multiple hidden onchange="handleCustomOrderDesignChange(event)">
+            <div class="co-design-grid" id="coDesignGrid"></div>
+          </div>
+
+          <button type="submit" class="cta-btn-gold" style="width:100%;justify-content:center;margin-top:0.5rem;">
+            Submit inquiry
+          </button>
+        </form>
+      </div>
+
+      <div id="orderReceiptContainer" style="display:none;"></div>
+    </div>
+  </div>
+</body>
+</html>

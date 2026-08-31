@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magnet Tibeb Admin</title>
+  <meta name="description" content="Magnet Tibeb atelier admin dashboard — UI prototype">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0..1&display=swap">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <div class="admin-sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+
+    <aside class="admin-sidebar" id="adminSidebar" aria-label="Admin navigation">
+      <a href="../index.html" class="admin-brand" id="brandHome">
+        <h1>Magnet Tibeb</h1>
+        <p>Atelier Admin</p>
+      </a>
+
+      <nav class="admin-nav">
+        <button type="button" class="admin-nav-link active" data-nav="dashboard">
+          <span class="material-symbols-outlined">dashboard</span>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" class="admin-nav-link" data-nav="orders">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span>Orders</span>
+        </button>
+        <button type="button" class="admin-nav-link" data-nav="reports">
+          <span class="material-symbols-outlined">analytics</span>
+          <span>Reports</span>
+        </button>
+        <button type="button" class="admin-nav-link" data-nav="collections">
+          <span class="material-symbols-outlined">apparel</span>
+          <span>Collections</span>
+        </button>
+        <button type="button" class="admin-nav-link" data-nav="store">
+          <span class="material-symbols-outlined">inventory_2</span>
+          <span>Store</span>
+        </button>
+        <button type="button" class="admin-nav-link" data-nav="staff">
+          <span class="material-symbols-outlined">badge</span>
+          <span>Staff</span>
+        </button>
+
+        <button type="button" class="admin-nav-link bottom" data-nav="settings">
+          <span class="material-symbols-outlined">settings</span>
+          <span>Settings</span>
+        </button>
+        <button type="button" class="admin-nav-link danger" id="signOutBtn">
+          <span class="material-symbols-outlined">logout</span>
+          <span>Sign out</span>
+        </button>
+      </nav>
+    </aside>
+
+    <header class="admin-header">
+      <div class="admin-header-left">
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <p class="admin-header-title" id="headerTitle">Dashboard</p>
+      </div>
+      <div class="admin-header-right">
+        <div class="loc-switcher-wrap">
+          <span class="material-symbols-outlined loc-switcher-icon">storefront</span>
+          <select class="loc-switcher" id="adminLocationSelect" aria-label="Filter by location">
+          </select>
+        </div>
+
+        <div class="notif-wrap">
+          <button type="button" class="icon-btn" id="notifBtn" aria-label="Notifications">
+            <span class="material-symbols-outlined">notifications</span>
+            <span class="notif-badge" id="notifBadge">3</span>
+          </button>
+          <div class="notif-panel" id="notifPanel">
+            <h4>Notifications</h4>
+            <div id="notifList"></div>
+          </div>
+        </div>
+
+        <button type="button" class="lang-pill" id="langPill" title="Switch language">
+          <span class="material-symbols-outlined" style="font-size:1rem">translate</span>
+          <span id="langPillLabel">EN</span>
+        </button>
+
+        <div class="user-chip">
+          <span class="name" id="userName">Admin User</span>
+          <div class="avatar" id="userAvatar">AU</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <div class="admin-main-bg tlf-pattern" aria-hidden="true"></div>
+      <div class="admin-main-inner" id="viewRoot"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/locations.js"></script>
+  <script src="js/mock-data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
